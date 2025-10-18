@@ -1,0 +1,961 @@
+{
+  "chapters": [
+    {
+      "chapterId": "chapter-1",
+      "name": "Chapter 1: Awakening",
+      "partnerId": "zephyr",
+      "lockedLoadout": {
+        "ultimate": "ZP010",
+        "passives": ["ZP001", "ZP003"]
+      },
+      "nodes": [
+        {
+          "nodeId": "ch1-node1",
+          "type": "vn",
+          "position": { "x": 15, "y": 75 },
+          "connectedTo": ["ch1-node2"],
+          "sceneId": "ch1_hospital_room"
+        },
+        {
+          "nodeId": "ch1-node2",
+          "type": "combat",
+          "position": { "x": 30, "y": 65 },
+          "connectedTo": ["ch1-node3"],
+          "waves": 2,
+          "difficulty": "tutorial",
+          "preCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "Demons! The Rift spat them out three years ago. Seoul fell!",
+              "duration": 3000
+            }
+          ],
+          "midCombatDialogue": [
+            {
+              "trigger": "wave_end",
+              "triggerValue": 1,
+              "dialogue": {
+                "speaker": "partner",
+                "text": "Quick! Grab one of these boosters before the next wave hits!",
+                "duration": 3000,
+                "pauseCombat": true
+              }
+            }
+          ],
+          "postCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "See? Still got it.",
+              "duration": 2500
+            }
+          ]
+        },
+        {
+          "nodeId": "ch1-node3",
+          "type": "vn",
+          "position": { "x": 45, "y": 55 },
+          "connectedTo": ["ch1-node4"],
+          "sceneId": "ch1_stairwell"
+        },
+        {
+          "nodeId": "ch1-node4",
+          "type": "combat",
+          "position": { "x": 60, "y": 45 },
+          "connectedTo": ["ch1-node5"],
+          "waves": 3,
+          "difficulty": "tutorial",
+          "midCombatDialogue": [
+            {
+              "trigger": "wave_start",
+              "triggerValue": 3,
+              "dialogue": {
+                "speaker": "partner",
+                "text": "That's a Screamer! Don't let it grab you!",
+                "duration": 2500
+              }
+            }
+          ],
+          "postCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "That counter... you really are still in there.",
+              "duration": 2500
+            }
+          ]
+        },
+        {
+          "nodeId": "ch1-node5",
+          "type": "vn",
+          "position": { "x": 75, "y": 35 },
+          "connectedTo": [],
+          "sceneId": "ch1_city_overlook"
+        }
+      ]
+    },
+    {
+      "chapterId": "chapter-2",
+      "name": "Chapter 2: Echoes",
+      "partnerId": "kai",
+      "lockedLoadout": {
+        "ultimate": "KA010",
+        "passives": ["KA001", "KA002"]
+      },
+      "nodes": [
+        {
+          "nodeId": "ch2-node1",
+          "type": "vn",
+          "position": { "x": 20, "y": 70 },
+          "connectedTo": ["ch2-node2"],
+          "sceneId": "ch2_safehouse_return"
+        },
+        {
+          "nodeId": "ch2-node2",
+          "type": "vn",
+          "position": { "x": 35, "y": 55 },
+          "connectedTo": ["ch2-node3"],
+          "sceneId": "ch2_underground_club"
+        },
+        {
+          "nodeId": "ch2-node3",
+          "type": "combat",
+          "position": { "x": 55, "y": 40 },
+          "connectedTo": ["ch2-node4"],
+          "waves": 3,
+          "difficulty": "moderate",
+          "midCombatDialogue": [
+            {
+              "trigger": "wave_start",
+              "triggerValue": 2,
+              "dialogue": {
+                "speaker": "partner",
+                "text": "Watch the mirrors! They're using reflections!",
+                "duration": 3000,
+                "pauseCombat": false
+              }
+            }
+          ],
+          "postCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "You still move like before. Exactly like before.",
+              "duration": 2500
+            }
+          ]
+        },
+        {
+          "nodeId": "ch2-node4",
+          "type": "vn",
+          "position": { "x": 75, "y": 25 },
+          "connectedTo": [],
+          "sceneId": "ch2_mirror_fragment"
+        }
+      ]
+    },
+    {
+      "chapterId": "chapter-3",
+      "name": "Chapter 3: Fracture",
+      "partnerId": "n",
+      "lockedLoadout": {
+        "ultimate": "N010",
+        "passives": ["N001", "N002"]
+      },
+      "nodes": [
+        {
+          "nodeId": "ch3-node1",
+          "type": "vn",
+          "position": { "x": 15, "y": 75 },
+          "connectedTo": ["ch3-node2"],
+          "sceneId": "ch3_war_council"
+        },
+        {
+          "nodeId": "ch3-node2",
+          "type": "combat",
+          "position": { "x": 30, "y": 60 },
+          "connectedTo": ["ch3-node3"],
+          "waves": 4,
+          "difficulty": "hard",
+          "midCombatDialogue": [
+            {
+              "trigger": "wave_end",
+              "triggerValue": 2,
+              "dialogue": {
+                "speaker": "partner",
+                "text": "Come on! That all you got?! Boss! Keep firing! I've got you!",
+                "duration": 3000,
+                "pauseCombat": false
+              }
+            }
+          ],
+          "postCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "See? Unstoppable.",
+              "duration": 2500
+            }
+          ]
+        },
+        {
+          "nodeId": "ch3-node3",
+          "type": "vn",
+          "position": { "x": 47, "y": 45 },
+          "connectedTo": ["ch3-node4"],
+          "sceneId": "ch3_betrayal"
+        },
+        {
+          "nodeId": "ch3-node4",
+          "type": "combat",
+          "position": { "x": 62, "y": 32 },
+          "connectedTo": ["ch3-node5"],
+          "waves": 3,
+          "difficulty": "hard",
+          "boss": "echo_corrupted",
+          "preCombatDialogue": [
+            {
+              "speaker": "partner",
+              "text": "Shut UP! That's not them anymore!",
+              "duration": 3000
+            },
+            {
+              "speaker": "enemy",
+              "text": "We used to be unstoppable together! Remember?!",
+              "duration": 3000
+            }
+          ],
+          "midCombatDialogue": [
+            {
+              "trigger": "health_threshold",
+              "triggerValue": 50,
+              "dialogue": {
+                "speaker": "enemy",
+                "text": "You taught me everything! Every move I'm using against you—YOU taught me!",
+                "duration": 3000,
+                "pauseCombat": true
+              }
+            }
+          ],
+          "postCombatDialogue": [
+            {
+              "speaker": "player",
+              "text": "Come back. Please.",
+              "duration": 3000
+            },
+            {
+              "speaker": "narrator",
+              "text": "Echo staggers back, corruption flickering. They look at you one last time—genuine pain—then vanish in a burst of Rift energy.",
+              "duration": 4000
+            }
+          ]
+        },
+        {
+          "nodeId": "ch3-node5",
+          "type": "vn",
+          "position": { "x": 80, "y": 20 },
+          "connectedTo": [],
+          "sceneId": "ch3_standing_together"
+        }
+      ]
+    }
+  ],
+  "scenes": {
+    "ch1_hospital_room": {
+      "sceneId": "ch1_hospital_room",
+      "nodeId": "ch1-node1",
+      "partnerId": "zephyr",
+      "background": "./backgrounds/int_hospital_room.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Your eyelids feel heavy. The sterile scent of disinfectant mixed with something... burnt... fills your lungs. Somewhere close, a heart monitor beeps—steady, mechanical. Where are you?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "relieved",
+          "text": "Boss! You're awake. Thank god..."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "A figure hovers above you—sharp features softened by concern, silver-white hair catching the emergency lights, ice-blue eyes searching yours. He feels familiar, but the connection won't form."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Who... who are you? Where am I?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "shocked",
+          "text": "It's me. Zephyr. Your right hand. You've been out for three days—the ambush at the warehouse... they got you bad."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Ambush? Warehouse? The words tumble through your mind like strangers. Pain pulses at your temples."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "I don't... I don't remember. Any of it. Who am I?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "fearful",
+          "text": "You're... you're the Boss. You lead us. You—"
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "A distant explosion shakes the building. Glass rattles. Red emergency lights flash."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "determined",
+          "text": "No time. They found us. We have to move. NOW."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "encouraging",
+          "text": "Come on. You always said I worry too much. Let's prove me wrong, yeah?"
+        }
+      ]
+    },
+    "ch1_stairwell": {
+      "sceneId": "ch1_stairwell",
+      "nodeId": "ch1-node3",
+      "partnerId": "zephyr",
+      "background": "./backgrounds/int_stairwell_ruins.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The stairwell stretches up endlessly. Each step hurts. Zephyr stays close, protective."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Tell me what happened. To the city. To... us."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "serious",
+          "text": "Three years ago. K-pop festival. Biggest in Seoul's history. The Rift opened right in the middle of the main stage."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "bitter",
+          "text": "Millions of people. All that joy, that energy... the demons fed on it. By morning, half the city was gone."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "And I was there?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "soft",
+          "text": "We both were. You saved a lot of people that night. Including me."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "thoughtful",
+          "text": "You also have a twin. Echo. You two were inseparable."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "A twin? Where are they?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "careful",
+          "text": "Echo went missing two months ago. Scouting mission. We... we haven't found them."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "We'll find them."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "sad",
+          "text": "That's exactly what you said before. Come on. Rooftop's close."
+        }
+      ]
+    },
+    "ch1_city_overlook": {
+      "sceneId": "ch1_city_overlook",
+      "nodeId": "ch1-node5",
+      "partnerId": "zephyr",
+      "background": "./backgrounds/ext_city_overlook.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The rooftop air hits you like a slap—cold, tinged with smoke and ozone. The city sprawls before you: a graveyard of neon and steel, beautiful and broken."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "This is home?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "pensive",
+          "text": "What's left of it."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Long pause. Just breathing. Wind. Distant sirens. The weight of everything settles."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "vulnerable",
+          "text": "You don't remember the crew. Kai. N. Me. But... maybe that's okay. Fresh start, right?"
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Help me remember. Or... we'll make new memories."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "hopeful",
+          "text": "Yeah. We can do that."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "partner",
+          "partnerId": "zephyr",
+          "emotion": "encouraging",
+          "text": "The crew's waiting. Let's go home."
+        }
+      ]
+    },
+    "ch2_safehouse_return": {
+      "sceneId": "ch2_safehouse_return",
+      "nodeId": "ch2-node1",
+      "partnerId": "kai",
+      "background": "./backgrounds/int_safehouse.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The safehouse feels lived-in—scattered gear, empty coffee cups, a wall covered in maps and photos. Home. Allegedly."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "other",
+          "partnerId": "zephyr",
+          "emotion": "casual",
+          "text": "We're back! Boss is awake!"
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Two figures emerge from the shadows."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "other",
+          "partnerId": "n",
+          "emotion": "suspicious",
+          "text": "So the rumors are true. You're up."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "He's broad-shouldered, built like a brawler. His eyes are sharp—analyzing, judging."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "controlled",
+          "text": "Welcome back... Boss."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The other one moves like silk and steel. His eyes find yours—and for a moment, the world narrows to just that gaze."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Zephyr told me about you. Kai. N."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "other",
+          "partnerId": "n",
+          "emotion": "aggressive",
+          "text": "Told you *about* us? Like we're strangers?"
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "other",
+          "partnerId": "zephyr",
+          "emotion": "warning",
+          "text": "N..."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "other",
+          "partnerId": "n",
+          "emotion": "angry",
+          "text": "What? I'm supposed to pretend everything's fine? That our Boss waking up with no memory of us is just... what, a minor inconvenience?"
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "firm",
+          "text": "Enough."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "N backs down, but the anger radiates off him. He storms off to the far corner."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "gentle",
+          "text": "It's... good to see you standing. That's enough for now."
+        }
+      ]
+    },
+    "ch2_underground_club": {
+      "sceneId": "ch2_underground_club",
+      "nodeId": "ch2-node2",
+      "partnerId": "kai",
+      "background": "./backgrounds/int_club_ruins.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The old club is a tomb of better times. Posters of K-pop idols peel from walls. The stage where thousands danced now hosts something darker."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "focused",
+          "text": "Stay close. They nest here at night."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Kai... I'm sorry. About not remembering."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Kai freezes. His shoulders tense."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "restrained",
+          "text": "You have nothing to apologize for."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "But I can see it hurts you."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "vulnerable",
+          "text": "You were the only one who ever... *saw* me. Before the Rift. After. When I was invisible to everyone else—just another backup dancer in the formation—you *looked*."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "pained",
+          "text": "And now you look at me like a stranger."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Then... help me see you again. Now. Show me who you are."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "hopeful",
+          "text": "I can do that."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "A loud screech echoes through the ruins. Demons approaching."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "determined",
+          "text": "Starting now."
+        }
+      ]
+    },
+    "ch2_mirror_fragment": {
+      "sceneId": "ch2_mirror_fragment",
+      "nodeId": "ch2-node4",
+      "partnerId": "kai",
+      "background": "./backgrounds/int_backstage_maze.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Something shifts. The air thickens. Memory—or the ghost of one—rises like smoke."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "A stylized flashback surfaces: you and Kai, months ago, in this same backstage area. Before the ambush. He's showing you a dance move."
+        },
+        {
+          "speakerName": "Kai (Memory)",
+          "speakerType": "memory",
+          "emotion": "happy",
+          "text": "No, like this—weight on your back foot, then flow forward. It's all about the transition."
+        },
+        {
+          "speakerName": "You (Memory)",
+          "speakerType": "memory",
+          "emotion": "playful",
+          "text": "I'm a fighter, not a dancer."
+        },
+        {
+          "speakerName": "Kai (Memory)",
+          "speakerType": "memory",
+          "emotion": "soft",
+          "text": "All combat is dance. You taught me that."
+        },
+        {
+          "speakerName": "Kai (Memory)",
+          "speakerType": "memory",
+          "emotion": "intimate",
+          "text": "You're not alone in this. Whatever comes next. You remember that, right?"
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The memory fractures, shattering like glass. You're on your knees, gasping."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "alarmed",
+          "text": "What happened? Are you hurt?"
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "I... saw something. You and me. Here. You were teaching me—"
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "hopeful",
+          "text": "You remember?"
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Just... fragments. Your laugh. Your hand on my shoulder. I can't—it's already fading."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "partner",
+          "partnerId": "kai",
+          "emotion": "devoted",
+          "text": "It's a start. Memories or not... I'll wait. However long it takes."
+        }
+      ]
+    },
+    "ch3_war_council": {
+      "sceneId": "ch3_war_council",
+      "nodeId": "ch3-node1",
+      "partnerId": "n",
+      "background": "./backgrounds/int_war_room.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "The crew is gathered. Zephyr leans against a wall. Kai stands in shadow. N dominates the space—pacing, aggressive."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "frustrated",
+          "text": "We can't keep playing defense! The Rift nodes are getting stronger. We need to hit them. Hard."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "other",
+          "partnerId": "zephyr",
+          "emotion": "cautious",
+          "text": "Offensive means casualties. We barely have enough people as it is."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "fierce",
+          "text": "Waiting means *death*. Just slower."
+        },
+        {
+          "speakerName": "Kai",
+          "speakerType": "other",
+          "emotion": "thoughtful",
+          "text": "He's not wrong. The Hollow King is consolidating power. If we don't act soon—"
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Then we act. What's the target?"
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "evaluating",
+          "text": "You're asking the right questions. Good. Maybe you're still the Boss after all."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "determined",
+          "text": "Rift node, industrial district. Heavily guarded, but if we take it out, we weaken the Hollow King's anchor in this sector."
+        },
+        {
+          "speakerName": "Zephyr",
+          "speakerType": "other",
+          "partnerId": "zephyr",
+          "emotion": "worried",
+          "text": "That's suicide. The Dissonance will have eyes all over that area."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "grim",
+          "text": "Then we go loud. Fast. Together."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "fierce",
+          "text": "You used to say: 'Some things are worth dying for.' So prove it. Come with me. We end this."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "I'll be right beside you."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "proud",
+          "text": "Damn right you will."
+        }
+      ]
+    },
+    "ch3_betrayal": {
+      "sceneId": "ch3_betrayal",
+      "nodeId": "ch3-node3",
+      "partnerId": "n",
+      "background": "./backgrounds/ext_demon_territory.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Sudden silence. N tenses."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "alert",
+          "text": "Something's wrong."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Figures emerge from the shadows—demons, but led by a familiar human figure."
+        },
+        {
+          "speakerName": "Echo",
+          "speakerType": "villain",
+          "emotion": "resigned",
+          "text": "Sorry, Boss. You know I never wanted it to go this way."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "You...?"
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "betrayed",
+          "text": "Echo. You sold us out."
+        },
+        {
+          "speakerName": "Echo",
+          "speakerType": "villain",
+          "emotion": "defensive",
+          "text": "I'm *surviving*. Something you all seem to have forgotten how to do. The Hollow King wins. It's inevitable. I'm just making sure I'm on the right side when it happens."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "There's still time. Come back. We can—"
+        },
+        {
+          "speakerName": "Echo",
+          "speakerType": "villain",
+          "emotion": "sad",
+          "text": "You really don't remember me, do you? I was your first recruit. You told me I was family. But families fall apart, Boss. Especially in hell."
+        },
+        {
+          "speakerName": "Echo",
+          "speakerType": "villain",
+          "emotion": "final",
+          "text": "I hope you understand. Goodbye."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Echo vanishes. The demon horde closes in."
+        }
+      ]
+    },
+    "ch3_standing_together": {
+      "sceneId": "ch3_standing_together",
+      "nodeId": "ch3-node5",
+      "partnerId": "n",
+      "background": "./backgrounds/ext_rift_overlook.webp",
+      "dialogues": [
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "N sits on a broken concrete slab, staring at nothing."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "You okay?"
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "bitter",
+          "text": "No. But I'll survive. Always do."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "Silence settles. You sit beside him."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "raw",
+          "text": "You don't remember, but... you saved me. Before the Rift. I was just an underground fighter, hurting people for money. No future. No purpose."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "fierce",
+          "text": "You gave me something worth fighting *for*. Not just against. And then you almost died, and I thought... I thought I'd lost that."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "You didn't. I'm here."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "frustrated",
+          "text": "But you don't remember. You don't remember *me*. The person I was to you."
+        },
+        {
+          "speakerName": "You",
+          "speakerType": "player",
+          "text": "Then tell me. Show me. Help me remember, or... build something new. Either way, I'm not going anywhere."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "relieved",
+          "text": "You really are the Boss. Even without memories. That same stubborn hope."
+        },
+        {
+          "speakerName": "N",
+          "speakerType": "partner",
+          "partnerId": "n",
+          "emotion": "determined",
+          "text": "Alright. We'll build something new. Together."
+        },
+        {
+          "speakerName": "Narrator",
+          "speakerType": "narrator",
+          "text": "For the first time since you woke in that hospital, something feels certain: You belong here. With them. And you'll fight to protect this—whatever it takes."
+        }
+      ]
+    }
+  }
+}
+

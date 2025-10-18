@@ -1,0 +1,78 @@
+/* Light Neon Theme - For Base/Social Screens */
+/* Used for: HQ, Campaign Map, Contacts, Recall, Memories, Home */
+
+.theme-light {
+  /* Background Colors */
+  --bg-primary: #f5f5f5;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #fafafa;
+  --bg-elevated: #ffffff;
+  --bg-overlay: rgba(255, 255, 255, 0.95);
+  
+  /* Text Colors */
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --text-inverse: #ffffff;
+  
+  /* Border Colors */
+  --border-primary: rgba(0, 0, 0, 0.1);
+  --border-secondary: rgba(0, 0, 0, 0.05);
+  
+  /* Shadows & Glows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --glow-cyan: 0 0 10px rgba(0, 255, 255, 0.3);
+  --glow-magenta: 0 0 10px rgba(255, 0, 255, 0.3);
+  --glow-yellow: 0 0 10px rgba(255, 255, 0, 0.3);
+  
+  /* Interactive Elements */
+  --button-primary-bg: var(--neon-cyan);
+  --button-primary-text: #000000;
+  --button-secondary-bg: var(--bg-secondary);
+  --button-secondary-text: var(--text-primary);
+  --button-hover-bg: var(--neon-magenta);
+  
+  /* Navigation */
+  --nav-bg: rgba(255, 255, 255, 0.98);
+  --nav-text: var(--text-secondary);
+  --nav-active: var(--neon-cyan);
+  --nav-border: var(--border-primary);
+  
+  /* Cards */
+  --card-bg: var(--bg-secondary);
+  --card-border: var(--border-secondary);
+  --card-shadow: var(--shadow-md);
+  
+  /* Inputs */
+  --input-bg: var(--bg-secondary);
+  --input-border: var(--border-primary);
+  --input-text: var(--text-primary);
+  --input-placeholder: var(--text-tertiary);
+}
+
+/* Apply light theme globally by default */
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Light theme specific styles */
+.theme-light .neon-accent {
+  color: var(--neon-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.theme-light .neon-border {
+  border: 2px solid var(--neon-cyan);
+  box-shadow: var(--glow-cyan);
+}
+
+.theme-light .glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-lg);
+}
+

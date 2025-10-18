@@ -1,0 +1,93 @@
+Parameter,Value,Unit,Description
+# PLAYER & PARTNER BASE STATS,,,
+player_base_health,200,HP,Base health for player and partner before role modifiers - PHASE 2 (was 150)
+player_base_attack,30,damage,Base attack power before role modifiers - BALANCED (was 25)
+player_base_defense,15,damage reduction,Base defense (currently not applied to damage calc)
+player_base_speed,1.0,multiplier,Base speed affecting attack cooldown
+player_base_mana,100,mana,Maximum mana for ultimates
+,,,
+# ROLE MODIFIERS,,,
+tank_health_multiplier,1.5,multiplier,Tank gets 50% more HP (150 → 225)
+tank_defense_multiplier,1.3,multiplier,Tank gets 30% more defense (15 → 19.5)
+carry_attack_multiplier,1.3,multiplier,Carry gets 30% more attack (25 → 32.5)
+tank_attack_range,100,pixels,Tank melee range
+ranged_attack_range,9999,pixels,Ranged infinite range (projectile)
+melee_attack_range,100,pixels,Melee attack range
+,,,
+# ATTACK MECHANICS,,,
+attack_cooldown_base,2000,milliseconds,Base attack cooldown - PHASE 2 (+25% attack speed, was 2500)
+mana_gain_per_attack,10,percent,Mana gained per auto-attack (Ranged/Melee)
+mana_gain_per_hit,10,percent,Mana gained per enemy hit (Tank)
+projectile_speed,8,pixels/frame,Speed of ranged projectiles
+,,,
+# ENEMY BASE STATS (WAVE 1),,,
+grunt_health,40,HP,Grunt base health - BALANCED (was 50)
+grunt_attack,8,damage,Grunt base attack power - PHASE 2 (-20%, was 10)
+grunt_speed,2.0,multiplier,Grunt movement speed (2x faster)
+grunt_width,60,pixels,Grunt sprite width
+grunt_height,60,pixels,Grunt sprite height
+,,,
+elite_health,120,HP,Elite base health
+elite_attack,16,damage,Elite base attack power - PHASE 2 (-20%, was 20)
+elite_speed,1.6,multiplier,Elite movement speed
+elite_width,90,pixels,Elite sprite width
+elite_height,90,pixels,Elite sprite height
+,,,
+boss_health,300,HP,Boss base health
+boss_attack,35,damage,Boss base attack power
+boss_speed,1.0,multiplier,Boss movement speed
+boss_width,120,pixels,Boss sprite width
+boss_height,120,pixels,Boss sprite height
+,,,
+enemy_attack_range,100,pixels,Range at which enemies stop and attack
+,,,
+# WAVE SCALING,,,
+wave_stat_multiplier,0.15,per wave,Enemy stats scale by 15% per wave - PHASE 2 (was 0.2)
+wave_count_multiplier,0.25,per wave,Enemy count scales by 25% per wave - PHASE 2 (was 0.3)
+wave_base_count,8,enemies,Base number of enemies in wave 1
+,,,
+# WAVE SPAWN PATTERN,,,
+wave_intro_percentage,0.3,percentage,30% of enemies spawn immediately (visible)
+wave_horde_percentage,0.7,percentage,70% of enemies spawn from off-screen
+enemy_spawn_delay_min,300,milliseconds,Minimum delay between enemy spawns
+enemy_spawn_delay_variance,200,milliseconds,Random variance added to spawn delay
+,,,
+# DIFFICULTY CURVE,,,
+# Wave 1: baseCount * 1.0 = 8 enemies,,,
+# Wave 2: baseCount * 1.5 = 12 enemies,,,
+# Wave 3: baseCount * 2.0 = 16 enemies,,,
+# Wave 4: baseCount * 2.5 = 20 enemies,,,
+# Wave 5: baseCount * 3.0 = 24 enemies,,,
+,,,
+# STAT MODIFIER SYSTEM,,,
+damage_passive_mod_3star,0.08,multiplier,3-star passive damage boost
+damage_passive_mod_4star,0.12,multiplier,4-star passive damage boost (dual)
+damage_passive_mod_5star,0.20,multiplier,5-star passive damage boost
+defense_passive_mod_3star,0.08,multiplier,3-star passive defense boost
+defense_passive_mod_4star,0.12,multiplier,4-star passive defense boost
+defense_passive_mod_5star,0.20,multiplier,5-star passive defense boost
+health_passive_mod_4star,0.12,multiplier,4-star passive health boost
+speed_passive_mod_3star,0.06,multiplier,Secondary stat speed boost
+speed_passive_mod_4star,0.06,multiplier,Secondary stat speed boost
+mana_passive_mod_3star,0.08,multiplier,3-star passive mana generation boost
+mana_passive_mod_5star,0.20,multiplier,5-star passive mana generation boost
+,,,
+# RECOMMENDED BALANCE ADJUSTMENTS,,,
+# TO MAKE GAME EASIER:,,,
+# 1. Reduce wave_stat_multiplier to 0.20 (from 0.30),,,
+# 2. Reduce wave_count_multiplier to 0.30 (from 0.50),,,
+# 3. Increase player_base_attack to 35 (from 25),,,
+# 4. Increase player_base_health to 200 (from 150),,,
+# 5. Reduce grunt_health to 35 (from 50),,,
+# 6. Increase player_base_speed to 1.2 (from 1.0),,,
+,,,
+# TO MAKE TANK MORE EFFECTIVE:,,,
+# 1. Implement defense damage reduction,,,
+# 2. Increase tank_health_multiplier to 1.8 (from 1.5),,,
+# 3. Add enemy AI to prioritize Tank over Carry,,,
+,,,
+# TO MAKE COMBAT FASTER:,,,
+# 1. Reduce attack_cooldown_base to 2000 (from 2500),,,
+# 2. Increase mana_gain_per_attack to 15 (from 10),,,
+# 3. Increase projectile_speed to 10 (from 8),,,
+

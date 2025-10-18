@@ -1,0 +1,440 @@
+/* Recall Screen (Gacha) - Light Neon Theme */
+
+#recall {
+  /* Fullscreen immersive experience */
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#recall .screen-content {
+  /* Remove default padding for fullscreen experience */
+  padding: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+}
+
+.recall-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/backgrounds/hq_background.webp');
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Scrollable Content */
+.recall-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow-y: auto;
+  padding: 12px;
+  padding-top: calc(var(--header-height, 60px) + 210px); /* Header + banner tabs height */
+  padding-bottom: calc(var(--bottom-nav-height, 72px) + 20px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 2;
+}
+
+/* Header Resources */
+.recall-header-resources {
+  display: flex;
+  gap: 12px;
+}
+
+.resource-display {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.resource-display .material-icons {
+  font-size: 18px;
+  color: #4fd1c5;
+}
+
+.resource-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  min-width: 30px;
+  text-align: right;
+}
+
+/* Banner Tabs - Fixed Position */
+.recall-banner-tabs {
+  position: fixed;
+  top: calc(var(--header-height, 60px) + 12px);
+  left: 12px;
+  right: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  z-index: 10;
+  max-width: calc(100% - 24px);
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .recall-banner-tabs {
+    max-width: 576px; /* 600px - 24px for padding */
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+}
+
+.recall-banner-tab {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.recall-banner-tab:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.recall-banner-tab-active {
+  background: linear-gradient(135deg, rgba(79, 209, 197, 0.15), rgba(72, 219, 251, 0.15));
+  border-color: rgba(79, 209, 197, 0.5);
+  box-shadow: 0 0 20px rgba(79, 209, 197, 0.3);
+}
+
+.banner-tab-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.recall-banner-tab-active .banner-tab-title {
+  color: #4fd1c5;
+}
+
+.banner-tab-subtitle {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.recall-banner-tab-active .banner-tab-subtitle {
+  color: rgba(79, 209, 197, 0.8);
+}
+
+/* Banner Display */
+.recall-banner-display {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  min-height: 300px;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+}
+
+.banner-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+
+.banner-description {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  text-align: center;
+}
+
+.banner-featured-abilities {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.featured-ability-card {
+  width: 100px;
+  aspect-ratio: 1;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(79, 209, 197, 0.3);
+  box-shadow: 0 0 15px rgba(79, 209, 197, 0.2);
+}
+
+.featured-ability-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-ability-rarity {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  font-size: 10px;
+  color: #ffd700;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.banner-rate-boost {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.1));
+  border: 2px solid rgba(255, 215, 0, 0.4);
+  border-radius: 24px;
+  color: #ffd700;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.banner-rate-boost .material-icons {
+  font-size: 20px;
+}
+
+/* Pull Section */
+.recall-pull-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.pull-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pull-button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: linear-gradient(135deg, rgba(79, 209, 197, 0.1), rgba(72, 219, 251, 0.1));
+  border: 2px solid rgba(79, 209, 197, 0.3);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pull-button:hover:not(.disabled) {
+  background: linear-gradient(135deg, rgba(79, 209, 197, 0.2), rgba(72, 219, 251, 0.2));
+  border-color: rgba(79, 209, 197, 0.5);
+  box-shadow: 0 0 25px rgba(79, 209, 197, 0.4);
+  transform: scale(1.02);
+}
+
+.pull-button.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pull-button-multi {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.1));
+  border-color: rgba(255, 215, 0, 0.4);
+}
+
+.pull-button-multi:hover:not(.disabled) {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(255, 165, 0, 0.2));
+  border-color: rgba(255, 215, 0, 0.6);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+}
+
+.pull-button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.pull-button-icon .material-icons {
+  font-size: 32px;
+  color: #4fd1c5;
+}
+
+.pull-button-multi .pull-button-icon .material-icons {
+  color: #ffd700;
+}
+
+.pull-button-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pull-button-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.pull-button-cost {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #4fd1c5;
+  font-weight: 600;
+}
+
+.pull-button-cost .material-icons {
+  font-size: 16px;
+}
+
+.pull-button-guarantee {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+/* Rates Info */
+.recall-rates-info {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.rates-info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rates-info-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.rates-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.rate-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.rate-rarity {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rate-5star .rate-rarity {
+  color: #ffd700;
+}
+
+.rate-4star .rate-rarity {
+  color: #da70d6;
+}
+
+.rate-3star .rate-rarity {
+  color: #4fd1c5;
+}
+
+.rate-value {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.rates-note {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .recall-banner-tabs {
+    grid-template-columns: 1fr;
+  }
+  
+  .banner-featured-abilities {
+    gap: 8px;
+  }
+  
+  .featured-ability-card {
+    width: 80px;
+  }
+  
+  .rates-list {
+    grid-template-columns: 1fr;
+  }
+}
+

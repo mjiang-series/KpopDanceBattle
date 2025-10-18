@@ -1,0 +1,304 @@
+/* Campaign Scene Player Styles - Love and Deepspace Inspired */
+/* Second-person, reader-insert VN style with centered character */
+
+.campaign-scene-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.9);
+  overflow: hidden;
+}
+
+.campaign-scene-player {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.campaign-scene-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.7);
+}
+
+.campaign-scene-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: calc(env(safe-area-inset-bottom) + 20px);
+  overflow: visible;
+}
+
+/* Character Portrait - Large, dramatic VN presentation */
+.campaign-scene-character {
+  position: absolute;
+  bottom: -15%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: character-fade-in 0.5s ease-out;
+  height: 110vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: visible;
+}
+
+@keyframes character-fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.campaign-character-portrait {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 15px 40px rgba(0, 0, 0, 0.9));
+}
+
+/* Dialogue Container */
+.campaign-scene-dialogue-container {
+  position: relative;
+  z-index: 3;
+  width: 90%;
+  max-width: 600px;
+  background: linear-gradient(135deg, rgba(10, 10, 30, 0.95), rgba(20, 20, 40, 0.95));
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 255, 255, 0.3);
+  animation: dialogue-slide-up 0.3s ease-out;
+}
+
+@keyframes dialogue-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Speaker Name */
+.campaign-scene-speaker {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.campaign-speaker-partner {
+  color: #ff00ff;
+  text-shadow: 0 0 10px rgba(255, 0, 255, 0.8);
+}
+
+.campaign-speaker-other {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+.campaign-speaker-player {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+.campaign-speaker-narrator {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  font-style: italic;
+}
+
+/* Dialogue Text */
+.campaign-scene-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-bottom: 20px;
+  min-height: 60px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Choices */
+.campaign-scene-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.campaign-choice-button {
+  width: 100%;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.2), rgba(255, 0, 255, 0.2));
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.campaign-choice-button::before {
+  content: '>';
+  position: absolute;
+  left: -20px;
+  font-size: 20px;
+  color: #00ffff;
+  transition: left 0.3s ease;
+}
+
+.campaign-choice-button:hover {
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.4), rgba(255, 0, 255, 0.4));
+  border-color: #00ffff;
+  transform: translateX(8px);
+  box-shadow: 0 4px 16px rgba(0, 255, 255, 0.4);
+}
+
+.campaign-choice-button:hover::before {
+  left: 12px;
+}
+
+.choice-relationship {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 8px;
+  background: rgba(255, 0, 255, 0.3);
+  border-radius: 8px;
+  font-size: 12px;
+  color: #ff00ff;
+  font-weight: 700;
+}
+
+/* Controls (Continue Button) */
+.campaign-scene-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.campaign-scene-next {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.3), rgba(255, 0, 255, 0.3));
+  border: 2px solid rgba(0, 255, 255, 0.6);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.campaign-scene-next:hover {
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.5), rgba(255, 0, 255, 0.5));
+  border-color: #00ffff;
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(0, 255, 255, 0.5);
+}
+
+.campaign-scene-next .material-icons-outlined {
+  font-size: 20px;
+}
+
+/* Tap Hint */
+.campaign-scene-hint {
+  position: absolute;
+  bottom: calc(env(safe-area-inset-bottom) + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  animation: hint-pulse 2s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes hint-pulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .campaign-scene-dialogue-container {
+    width: 95%;
+    padding: 20px;
+  }
+  
+  .campaign-scene-speaker {
+    font-size: 16px;
+  }
+  
+  .campaign-scene-text {
+    font-size: 14px;
+  }
+  
+  .campaign-choice-button {
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+  
+  .campaign-scene-character {
+    height: 105vh;
+    bottom: -12%;
+  }
+}
+
+@media (orientation: landscape) {
+  .campaign-scene-character {
+    height: 120vh;
+    bottom: -18%;
+  }
+  
+  .campaign-scene-dialogue-container {
+    max-width: 500px;
+    padding: 20px;
+  }
+  
+  .campaign-scene-text {
+    font-size: 14px;
+    min-height: 50px;
+  }
+}
+
+/* Scene Active State */
+body.scene-active {
+  overflow: hidden;
+}
+

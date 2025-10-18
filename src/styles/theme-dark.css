@@ -1,0 +1,99 @@
+/* Dark Noir Neon Theme - For Combat Screens */
+/* Used for: Raid/Combat (Endless & Campaign), Victory/Defeat, Upgrade Choice */
+
+.theme-dark {
+  /* Background Colors */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #1a1a2e;
+  --bg-tertiary: #16213e;
+  --bg-elevated: #1f1f3d;
+  --bg-overlay: rgba(26, 26, 46, 0.95);
+  
+  /* Text Colors */
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-tertiary: #999999;
+  --text-inverse: #000000;
+  
+  /* Border Colors */
+  --border-primary: rgba(255, 255, 255, 0.2);
+  --border-secondary: rgba(255, 255, 255, 0.1);
+  
+  /* Shadows & Glows */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.8);
+  --glow-cyan: 0 0 20px rgba(0, 255, 255, 0.6);
+  --glow-magenta: 0 0 20px rgba(255, 0, 255, 0.6);
+  --glow-blue: 0 0 20px rgba(65, 105, 225, 0.6);
+  --glow-purple: 0 0 20px rgba(157, 0, 255, 0.6);
+  
+  /* Interactive Elements */
+  --button-primary-bg: var(--neon-magenta);
+  --button-primary-text: #ffffff;
+  --button-secondary-bg: var(--bg-secondary);
+  --button-secondary-text: var(--text-primary);
+  --button-hover-bg: var(--neon-cyan);
+  
+  /* Navigation */
+  --nav-bg: rgba(26, 26, 46, 0.98);
+  --nav-text: var(--text-secondary);
+  --nav-active: var(--neon-magenta);
+  --nav-border: var(--border-primary);
+  
+  /* Cards */
+  --card-bg: var(--bg-secondary);
+  --card-border: var(--border-secondary);
+  --card-shadow: var(--shadow-lg);
+  
+  /* Inputs */
+  --input-bg: var(--bg-secondary);
+  --input-border: var(--border-primary);
+  --input-text: var(--text-primary);
+  --input-placeholder: var(--text-tertiary);
+  
+  /* Combat specific */
+  --hp-tank: #4CAF50;
+  --hp-carry: #2196F3;
+  --ultimate-charge: #9d00ff;
+}
+
+/* Dark theme specific styles */
+.theme-dark {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.theme-dark .neon-accent {
+  color: var(--neon-magenta);
+  text-shadow: var(--glow-magenta);
+}
+
+.theme-dark .neon-border {
+  border: 2px solid var(--neon-magenta);
+  box-shadow: var(--glow-magenta);
+}
+
+.theme-dark .glass-card {
+  background: rgba(26, 26, 46, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Combat-specific elements */
+.theme-dark .hp-bar.tank {
+  background: linear-gradient(to right, var(--hp-tank), rgba(76, 175, 80, 0.6));
+  box-shadow: 0 0 10px var(--hp-tank);
+}
+
+.theme-dark .hp-bar.carry {
+  background: linear-gradient(to right, var(--hp-carry), rgba(33, 150, 243, 0.6));
+  box-shadow: 0 0 10px var(--hp-carry);
+}
+
+.theme-dark .ultimate-bar {
+  background: linear-gradient(to right, var(--ultimate-charge), rgba(157, 0, 255, 0.6));
+  box-shadow: 0 0 15px var(--ultimate-charge);
+}
+

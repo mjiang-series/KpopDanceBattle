@@ -1,0 +1,53 @@
+{
+  "songs": [
+    {
+      "songId": "zephyr_one_shot",
+      "title": "One Shot",
+      "artist": "Zephyr",
+      "duration": 167,
+      "bpm": 128,
+      "audioFile": "audio/songs/zephyr/One Shot.mp3",
+      "coverArt": "memories/zephyr_memory_one_shot_portrait.png",
+      "iconBadge": "memories/zephyr_icon_one_shot.png",
+      "difficulties": {
+        "EASY": 3,
+        "NORMAL": 6,
+        "HARD": 9,
+        "EXPERT": 12
+      },
+      "charts": {
+        "EASY": "data/charts/zephyr_one_shot_easy.json",
+        "NORMAL": "data/charts/zephyr_one_shot_normal.json",
+        "HARD": "data/charts/zephyr_one_shot_hard.json",
+        "EXPERT": "data/charts/zephyr_one_shot_expert.json"
+      },
+      "genre": "K-Pop",
+      "description": "A high-energy track about taking your shot and never looking back."
+    },
+    {
+      "songId": "zephyr_edge_of_limit",
+      "title": "Edge of Limit",
+      "artist": "Zephyr",
+      "duration": 131,
+      "bpm": 135,
+      "audioFile": "audio/songs/zephyr/Edge of Limit.mp3",
+      "coverArt": "memories/zephyr_memory_edge_of_limit_portrait.png",
+      "iconBadge": "memories/zephyr_icon_edge_of_limit.png",
+      "difficulties": {
+        "EASY": 4,
+        "NORMAL": 7,
+        "HARD": 10,
+        "EXPERT": 13
+      },
+      "charts": {
+        "EASY": "data/charts/zephyr_edge_of_limit_easy.json",
+        "NORMAL": "data/charts/zephyr_edge_of_limit_normal.json",
+        "HARD": "data/charts/zephyr_edge_of_limit_hard.json",
+        "EXPERT": "data/charts/zephyr_edge_of_limit_expert.json"
+      },
+      "genre": "K-Pop",
+      "description": "Push yourself to the edge and beyond with this intense, high-BPM anthem."
+    }
+  ]
+}
+

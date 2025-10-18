@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrated Rhythm Mode - Mockup Index</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+      color: white;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .main-title {
+      font-size: 48px;
+      font-weight: bold;
+      background: linear-gradient(90deg, #00ffff, #00ff00, #00ffff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(0, 255, 255, 0.2);
+      border: 2px solid #00ffff;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #00ffff;
+      margin-top: 10px;
+    }
+
+    /* Info Box */
+    .info-box {
+      background: rgba(0, 0, 0, 0.6);
+      border: 2px solid rgba(0, 255, 255, 0.3);
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 40px;
+    }
+
+    .info-box h2 {
+      color: #00ffff;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .info-box p {
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .info-box ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    .info-box li {
+      padding: 8px 0;
+      padding-left: 25px;
+      position: relative;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .info-box li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #00ff00;
+      font-weight: bold;
+    }
+
+    /* Mockup Grid */
+    .mockup-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+
+    .mockup-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+      border: 2px solid rgba(0, 255, 255, 0.3);
+      border-radius: 20px;
+      padding: 30px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mockup-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.1), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .mockup-card:hover::before {
+      left: 100%;
+    }
+
+    .mockup-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      border-color: #00ffff;
+      box-shadow: 0 10px 40px rgba(0, 255, 255, 0.4);
+    }
+
+    .mockup-icon {
+      font-size: 64px;
+      margin-bottom: 20px;
+      display: block;
+      text-align: center;
+    }
+
+    .mockup-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00ffff;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .mockup-description {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .mockup-features {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .mockup-features li {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.6);
+      padding: 5px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .mockup-features li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: #00ffff;
+    }
+
+    .view-btn {
+      display: block;
+      width: 100%;
+      padding: 12px 20px;
+      background: linear-gradient(135deg, #00ffff, #00ff00);
+      border: none;
+      border-radius: 25px;
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .view-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(0, 255, 255, 0.5);
+    }
+
+    /* Comparison Table */
+    .comparison-section {
+      background: rgba(0, 0, 0, 0.6);
+      border: 2px solid rgba(0, 255, 255, 0.3);
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 40px;
+    }
+
+    .comparison-section h2 {
+      color: #00ffff;
+      font-size: 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .comparison-table th {
+      background: rgba(0, 255, 255, 0.1);
+      color: #00ffff;
+      font-weight: 600;
+    }
+
+    .comparison-table td {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* Links Section */
+    .links-section {
+      background: rgba(0, 0, 0, 0.6);
+      border: 2px solid rgba(0, 255, 255, 0.3);
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 40px;
+    }
+
+    .links-section h2 {
+      color: #00ffff;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .doc-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .doc-link {
+      padding: 12px 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      color: white;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .doc-link:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: #00ffff;
+      transform: translateX(5px);
+    }
+
+    .doc-link::before {
+      content: "📄";
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1 class="main-title">Integrated Rhythm Mode</h1>
+      <p class="subtitle">KpopDanceBattle × Hatsune Miku Style</p>
+      <span class="badge">✅ Integration Complete</span>
+    </header>
+
+    <!-- Info Box -->
+    <div class="info-box">
+      <h2>📋 What is This?</h2>
+      <p>
+        This is the <strong>integrated version</strong> of the rhythm minigame that seamlessly merges with the existing KpopDanceBattle game.
+        Unlike the standalone version, this maintains all existing UI patterns and reuses game assets.
+      </p>
+      <p><strong>Key Integration Points:</strong></p>
+      <ul>
+        <li>HQ Screen: RAID button → DANCE button (cyan theme)</li>
+        <li>Song Selection: Memory card grid layout (matches Memories screen)</li>
+        <li>Asset Reuse: Zephyr's memory portraits as song covers</li>
+        <li>Gameplay: Uses zephyr_chibi.png, player_chibi.png, stage.png</li>
+        <li>Navigation: Consistent with existing game flow</li>
+      </ul>
+    </div>
+
+    <!-- Mockup Grid -->
+    <div class="mockup-grid">
+      <!-- HQ Screen -->
+      <div class="mockup-card" onclick="window.location.href='hq-screen-integrated.html'">
+        <span class="mockup-icon">🏠</span>
+        <h2 class="mockup-title">HQ Screen (Modified)</h2>
+        <p class="mockup-description">
+          Modified main menu showing the DANCE button that replaces RAID. Maintains all existing elements.
+        </p>
+        <ul class="mockup-features">
+          <li>DANCE button with cyan gradient</li>
+          <li>"Dance Scores" leaderboard</li>
+          <li>Zephyr character display</li>
+          <li>Bottom navigation bar</li>
+        </ul>
+        <a href="hq-screen-integrated.html" class="view-btn">View HQ Screen →</a>
+      </div>
+
+      <!-- Song Selection -->
+      <div class="mockup-card" onclick="window.location.href='song-selection-integrated.html'">
+        <span class="mockup-icon">🎵</span>
+        <h2 class="mockup-title">Song Selection (Memory Grid)</h2>
+        <p class="mockup-description">
+          Memory card-style grid for browsing songs. Uses Zephyr's memory portraits as covers.
+        </p>
+        <ul class="mockup-features">
+          <li>Filter tabs (All | Zephyr | Kai | N)</li>
+          <li>Song cards with cover art</li>
+          <li>Difficulty indicators (4 levels)</li>
+          <li>High scores and grades</li>
+        </ul>
+        <a href="song-selection-integrated.html" class="view-btn">View Song Selection →</a>
+      </div>
+
+      <!-- Gameplay -->
+      <div class="mockup-card" onclick="window.location.href='gameplay-integrated.html'">
+        <span class="mockup-icon">🎮</span>
+        <h2 class="mockup-title">Gameplay (With Chibis)</h2>
+        <p class="mockup-description">
+          Full rhythm game interface using the 3 provided assets: stage.png, zephyr_chibi.png, player_chibi.png.
+        </p>
+        <ul class="mockup-features">
+          <li>Stage background with dancing chibis</li>
+          <li>5-lane note highway</li>
+          <li>Keyboard controls (D, F, J, K, SPACE)</li>
+          <li>Combo and score displays</li>
+        </ul>
+        <a href="gameplay-integrated.html" class="view-btn">View Gameplay →</a>
+      </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="comparison-section">
+      <h2>Integrated vs Standalone</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>Standalone Version</th>
+            <th>Integrated Version (This)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Navigation</strong></td>
+            <td>Independent rhythm hub</td>
+            <td>HQ DANCE button → Song Selection</td>
+          </tr>
+          <tr>
+            <td><strong>Song Selection</strong></td>
+            <td>Custom card layout</td>
+            <td>Memory grid (matches game UI)</td>
+          </tr>
+          <tr>
+            <td><strong>Assets</strong></td>
+            <td>Emoji placeholders</td>
+            <td>Zephyr memory portraits + chibis</td>
+          </tr>
+          <tr>
+            <td><strong>Color Theme</strong></td>
+            <td>Cyberpunk neon (generic)</td>
+            <td>Light neon cyan (game theme)</td>
+          </tr>
+          <tr>
+            <td><strong>Characters</strong></td>
+            <td>Generic dancers</td>
+            <td>Zephyr + Player chibis</td>
+          </tr>
+          <tr>
+            <td><strong>Integration</strong></td>
+            <td>Separate game mode</td>
+            <td>Seamless game feature</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Documentation Links -->
+    <div class="links-section">
+      <h2>📚 Documentation</h2>
+      <div class="doc-links">
+        <a href="../../../docs/RHYTHM_INTEGRATION_PLAN.md" class="doc-link">
+          Integration Plan (Main Doc)
+        </a>
+        <a href="../../../RHYTHM_INTEGRATION_SUMMARY.md" class="doc-link">
+          Integration Summary
+        </a>
+        <a href="INTEGRATION_MOCKUPS_README.md" class="doc-link">
+          Mockups Documentation
+        </a>
+        <a href="../../../docs/RHYTHM_MINIGAME_PLAN.md" class="doc-link">
+          Original Design Plan
+        </a>
+        <a href="../../../docs/RHYTHM_MINIGAME_IMPLEMENTATION_GUIDE.md" class="doc-link">
+          Implementation Guide
+        </a>
+        <a href="index.html" class="doc-link">
+          Standalone Mockups
+        </a>
+      </div>
+    </div>
+
+    <!-- Asset Info -->
+    <div class="info-box">
+      <h2>🎨 Asset Requirements</h2>
+      <p><strong>Already Available:</strong></p>
+      <ul>
+        <li>10 Zephyr memory portraits (song covers)</li>
+        <li>10 Zephyr memory icons (song badges)</li>
+        <li>2 Zephyr audio files (One Shot, Edge of Limit)</li>
+        <li>3 gameplay assets (zephyr_chibi, player_chibi, stage)</li>
+        <li>HQ background image (reused)</li>
+      </ul>
+      <p style="margin-top: 15px;"><strong>To Be Created:</strong></p>
+      <ul>
+        <li>Chart files (8 total: 2 songs × 4 difficulties)</li>
+        <li>CSS files for new screens</li>
+        <li>TypeScript screen classes</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
+

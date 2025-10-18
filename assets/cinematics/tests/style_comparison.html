@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Comparison - Anime vs Semi-Realistic</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #1a1a1a;
+      color: #ffffff;
+      font-family: 'Arial', sans-serif;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #00ffff;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #888;
+      margin-bottom: 30px;
+      font-size: 0.9rem;
+    }
+
+    .comparison-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .image-card {
+      background: #2a2a2a;
+      border-radius: 12px;
+      padding: 20px;
+      border: 2px solid #444;
+      transition: all 0.3s ease;
+    }
+
+    .image-card:hover {
+      border-color: #00ffff;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+      transform: translateY(-5px);
+    }
+
+    .image-card h2 {
+      color: #00ffff;
+      margin-bottom: 5px;
+      font-size: 1.2rem;
+    }
+
+    .image-card .meta {
+      color: #888;
+      font-size: 0.85rem;
+      margin-bottom: 15px;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid #555;
+    }
+
+    .notes {
+      margin-top: 15px;
+      padding: 15px;
+      background: #333;
+      border-radius: 8px;
+      border-left: 4px solid #00ffff;
+    }
+
+    .notes h3 {
+      color: #00ffff;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .notes ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .notes li {
+      padding: 4px 0;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .notes li::before {
+      content: '✓ ';
+      color: #00ffff;
+      font-weight: bold;
+      margin-right: 5px;
+    }
+
+    .notes li.con::before {
+      content: '✗ ';
+      color: #ff6b6b;
+    }
+
+    .recommendation {
+      max-width: 1400px;
+      margin: 40px auto 0;
+      padding: 30px;
+      background: linear-gradient(135deg, #1e3a5f 0%, #2d1b3d 100%);
+      border-radius: 12px;
+      border: 2px solid #00ffff;
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    }
+
+    .recommendation h2 {
+      color: #00ffff;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+
+    .recommendation p {
+      line-height: 1.6;
+      color: #ddd;
+      margin-bottom: 10px;
+    }
+
+    .cost-badge {
+      display: inline-block;
+      padding: 4px 8px;
+      background: #00ffff;
+      color: #000;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      margin-left: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .comparison-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎨 Style Comparison Test</h1>
+  <p class="subtitle">Boss Punch Frame - Which style matches your portraits better?</p>
+
+  <div class="comparison-container">
+    <!-- Original Portrait -->
+    <div class="image-card">
+      <h2>Original Portrait</h2>
+      <p class="meta">Source Asset | Style Reference</p>
+      <img src="/Users/mmjiang/Documents/Repositories/KpopMafiaRaids/assets/player_portrait_fullbody_transparent.png" alt="Original Portrait">
+      <div class="notes">
+        <h3>Style Characteristics</h3>
+        <ul>
+          <li>Anime illustration style</li>
+          <li>K-pop idol aesthetic</li>
+          <li>Cel-shaded with clean lines</li>
+          <li>Vibrant colors, sharp highlights</li>
+          <li>2D illustration (not photorealistic)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- GPT Image-1 Result (V2) -->
+    <div class="image-card">
+      <h2>GPT Image-1 (Current V2)</h2>
+      <p class="meta">OpenAI | 1024x1536 | $0.04</p>
+      <img src="../chapter1_frames/generated_20251010_21422.png" alt="GPT Image-1 Result">
+      <div class="notes">
+        <h3>Pros & Cons</h3>
+        <ul>
+          <li>Good character consistency</li>
+          <li>Dynamic action pose</li>
+          <li>High detail and quality</li>
+          <li class="con">Semi-realistic rendering</li>
+          <li class="con">Less cel-shaded anime style</li>
+          <li class="con">More painterly than line art</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ByteDance Seededit-3-i2i Result -->
+    <div class="image-card">
+      <h2>Seededit-3-i2i (Anime Test)</h2>
+      <p class="meta">ByteDance | guidance_scale: 8.0 | $0.02</p>
+      <img src="../tests/boss_punch_anime_test.jpg" alt="Anime Style Test">
+      <div class="notes">
+        <h3>Pros & Cons</h3>
+        <ul>
+          <li>More illustration-style</li>
+          <li>Better cel-shading attempt</li>
+          <li>Maintains 2D aesthetic</li>
+          <li>High guidance preserves style</li>
+          <li class="con">May lose some detail</li>
+          <li class="con">Action pose might vary</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="recommendation">
+    <h2>💡 Recommendation</h2>
+    <p><strong>Which style matches your portraits better?</strong></p>
+    <p>
+      <strong>If Seededit-3-i2i looks closer to anime style:</strong> 
+      Re-generate all 4 frames with ByteDance Seededit-3-i2i 
+      <span class="cost-badge">~$0.08 total</span>
+    </p>
+    <p>
+      <strong>If current GPT Image-1 is acceptable:</strong> 
+      Keep V2 as-is and just add anime keywords for Chapters 2 & 3
+      <span class="cost-badge">No extra cost</span>
+    </p>
+    <p>
+      <strong>If neither matches well:</strong> 
+      Use combat sprites directly (player_tank.png, zephyr_ranged.png) + manual compositing
+      <span class="cost-badge">$0, 100% style match</span>
+    </p>
+  </div>
+
+</body>
+</html>
+

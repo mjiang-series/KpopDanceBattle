@@ -1,0 +1,403 @@
+/* Chart Editor Screen - Create custom beatmaps */
+
+.chart-editor-background {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0a0a0a 100%);
+  z-index: 1;
+}
+
+.chart-editor-container {
+  position: fixed;
+  top: 60px; /* Below screen header */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+}
+
+/* Toolbar */
+.chart-editor-toolbar {
+  background: rgba(10, 10, 20, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+  padding: 12px 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+
+.toolbar-section {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.toolbar-section label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.song-selector,
+.difficulty-selector {
+  padding: 6px 12px;
+  background: rgba(20, 20, 40, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.song-selector:focus,
+.difficulty-selector:focus {
+  outline: none;
+  border-color: #00ffff;
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.5);
+}
+
+/* Note Type Buttons */
+.note-type-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.note-type-button {
+  padding: 6px 12px;
+  background: rgba(20, 20, 40, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.note-type-button:hover {
+  background: rgba(0, 255, 255, 0.2);
+  border-color: rgba(0, 255, 255, 0.6);
+}
+
+.note-type-button.active {
+  background: rgba(0, 255, 255, 0.4);
+  border-color: #00ffff;
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.5);
+}
+
+/* Editor Buttons */
+.editor-button {
+  padding: 6px 12px;
+  background: rgba(20, 20, 40, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.editor-button:hover {
+  background: rgba(0, 255, 255, 0.2);
+  border-color: rgba(0, 255, 255, 0.6);
+}
+
+.editor-button.primary {
+  background: rgba(0, 255, 255, 0.3);
+  border-color: #00ffff;
+}
+
+.editor-button.primary:hover {
+  background: rgba(0, 255, 255, 0.5);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.editor-button.danger {
+  background: rgba(255, 0, 0, 0.2);
+  border-color: rgba(255, 0, 0, 0.5);
+}
+
+.editor-button.danger:hover {
+  background: rgba(255, 0, 0, 0.4);
+  border-color: rgba(255, 0, 0, 0.8);
+}
+
+.time-display,
+.zoom-display {
+  color: #00ffff;
+  font-size: 14px;
+  font-weight: bold;
+  min-width: 80px;
+  text-align: center;
+}
+
+/* Editor Grid Container */
+.chart-editor-grid-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: rgba(10, 10, 20, 0.5);
+}
+
+/* Timeline */
+.chart-editor-timeline {
+  height: 40px;
+  background: rgba(20, 20, 40, 0.9);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+  position: relative;
+}
+
+.timeline-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* Editor Grid */
+.chart-editor-grid {
+  flex: 1;
+  display: flex;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.editor-lane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(0, 255, 255, 0.2);
+  position: relative;
+}
+
+.editor-lane:last-child {
+  border-right: none;
+}
+
+.lane-header {
+  height: 40px;
+  background: rgba(20, 20, 40, 0.9);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00ffff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.lane-content {
+  flex: 1;
+  position: relative;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(20, 20, 40, 0.3) 0px,
+    rgba(20, 20, 40, 0.3) 40px,
+    rgba(30, 30, 50, 0.3) 40px,
+    rgba(30, 30, 50, 0.3) 80px
+  );
+  cursor: crosshair;
+}
+
+.lane-content:hover {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 255, 255, 0.1) 0px,
+    rgba(0, 255, 255, 0.1) 40px,
+    rgba(30, 30, 50, 0.3) 40px,
+    rgba(30, 30, 50, 0.3) 80px
+  );
+}
+
+/* Editor Notes */
+.editor-note {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 30px;
+  background: rgba(0, 255, 255, 0.6);
+  border: 2px solid #00ffff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 255, 255, 0.4);
+}
+
+.editor-note:hover {
+  background: rgba(255, 0, 0, 0.8);
+  border-color: #ff0000;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.6);
+}
+
+.editor-note.note-tap {
+  background: rgba(0, 255, 255, 0.7);
+  border-color: #00ffff;
+}
+
+.editor-note.note-hold {
+  background: rgba(255, 0, 255, 0.7);
+  border-color: #ff00ff;
+}
+
+.editor-note.note-slide_left,
+.editor-note.note-slide_right {
+  background: rgba(255, 255, 0, 0.7);
+  border-color: #ffff00;
+}
+
+.editor-note.note-multi {
+  background: rgba(255, 128, 0, 0.7);
+  border-color: #ff8000;
+}
+
+.editor-note.note-fever {
+  background: linear-gradient(135deg, #ff0080, #ff8000);
+  border-color: #ff0080;
+}
+
+/* Info Panel */
+.chart-editor-info {
+  height: 60px;
+  background: rgba(10, 10, 20, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(0, 255, 255, 0.3);
+  padding: 12px 20px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.info-label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.info-value {
+  color: #00ffff;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Help Overlay */
+.chart-editor-help {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 20;
+}
+
+.help-toggle {
+  width: 50px;
+  height: 50px;
+  background: rgba(0, 255, 255, 0.3);
+  border: 2px solid #00ffff;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.help-toggle:hover {
+  background: rgba(0, 255, 255, 0.5);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  transform: scale(1.1);
+}
+
+.help-content {
+  position: absolute;
+  bottom: 60px;
+  right: 0;
+  width: 300px;
+  background: rgba(10, 10, 20, 0.98);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.help-content.hidden {
+  display: none;
+}
+
+.help-content h3 {
+  color: #00ffff;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.help-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.help-content li {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.help-content strong {
+  color: #00ffff;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .chart-editor-toolbar {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  
+  .editor-button,
+  .song-selector,
+  .difficulty-selector {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  
+  .lane-header {
+    font-size: 12px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .chart-editor-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .toolbar-section {
+    flex-wrap: wrap;
+  }
+  
+  .note-type-buttons {
+    flex-wrap: wrap;
+  }
+}
+

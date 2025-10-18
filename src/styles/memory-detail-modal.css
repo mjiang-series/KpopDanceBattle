@@ -1,0 +1,525 @@
+/* Memory Detail Modal - Light Neon Theme */
+
+.memory-detail-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.memory-detail-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.memory-detail-content {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 2px solid rgba(79, 209, 197, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 0 40px rgba(79, 209, 197, 0.3);
+  overflow-y: auto;
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Header */
+.memory-detail-header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px;
+  background: rgba(26, 26, 46, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.memory-detail-close {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 8px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.memory-detail-close:hover {
+  background: rgba(255, 77, 77, 0.2);
+  border-color: #ff4d4d;
+  box-shadow: 0 0 15px rgba(255, 77, 77, 0.3);
+}
+
+.memory-detail-close .material-icons {
+  font-size: 24px;
+}
+
+/* Portrait */
+.memory-detail-portrait {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(79, 209, 197, 0.1), rgba(72, 219, 251, 0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.memory-detail-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Video for cinematic loop */
+.memory-detail-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Icon Badge Overlay on Detail */
+.memory-detail-icon-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 64px;
+  height: 64px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid rgba(79, 209, 197, 0.5);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+.memory-detail-icon-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory-detail-icon-badge-fallback {
+  background: rgba(79, 209, 197, 0.15);
+}
+
+.memory-detail-icon-badge-fallback .material-icons {
+  font-size: 36px;
+  color: #4fd1c5;
+}
+
+/* Play Cinematic Icon - positioned below ability icon badge, matching icon badge style */
+/* Play/Pause Audio Button (for 5-star abilities) */
+.memory-play-audio-icon {
+  position: absolute;
+  top: 88px; /* Below icon badge (16px + 64px + 8px gap) */
+  left: 16px;
+  width: 64px;
+  height: 64px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid rgba(79, 209, 197, 0.5);
+  border-radius: 12px; /* Rounded square like icon badge */
+  color: #4fd1c5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  z-index: 3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.memory-play-audio-icon:hover {
+  background: rgba(79, 209, 197, 0.2);
+  border-color: #4fd1c5;
+  box-shadow: 0 4px 12px rgba(79, 209, 197, 0.4);
+  transform: scale(1.05);
+}
+
+.memory-play-audio-icon .material-icons {
+  font-size: 40px;
+}
+
+/* Info */
+.memory-detail-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.memory-detail-rarity {
+  font-size: 12px;
+  color: #ffd700;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.memory-detail-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.memory-detail-partner {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Level Section */
+.memory-detail-level-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.memory-level-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.level-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 500;
+}
+
+.level-value {
+  font-size: 18px;
+  color: #4fd1c5;
+  font-weight: 600;
+}
+
+.memory-level-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.memory-level-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4fd1c5, #48dbfb);
+  box-shadow: 0 0 10px rgba(79, 209, 197, 0.5);
+  transition: width 0.3s ease;
+}
+
+/* Description */
+.memory-detail-description {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ultimate-description {
+  font-size: 13px;
+  color: white;
+  line-height: 1.6;
+  padding: 12px;
+  background: rgba(79, 209, 197, 0.1);
+  border-left: 3px solid #4fd1c5;
+  border-radius: 4px;
+  margin: 0;
+}
+
+.memory-flavor-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Stats Section */
+.memory-detail-stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stats-section-title {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.memory-detail-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.memory-stat-item {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(79, 209, 197, 0.2);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.memory-stat-item .stat-name {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.memory-stat-item .stat-name .material-icons {
+  font-size: 14px;
+}
+
+.memory-stat-item .stat-value {
+  font-size: 16px;
+  color: #4fd1c5;
+  font-weight: 600;
+}
+
+/* Level Up Section */
+.memory-levelup-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(79, 209, 197, 0.05);
+  border: 1px solid rgba(79, 209, 197, 0.2);
+  border-radius: 12px;
+}
+
+.memory-shards-display {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.memory-shards-display .material-icons-outlined {
+  font-size: 24px;
+  color: #ffd700;
+}
+
+.shards-count {
+  font-size: 18px;
+  color: white;
+  font-weight: 600;
+}
+
+.shards-label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.memory-levelup-button {
+  background: linear-gradient(135deg, #4fd1c5, #48dbfb);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 15px rgba(79, 209, 197, 0.3);
+}
+
+.memory-levelup-button:hover:not(.disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(79, 209, 197, 0.5);
+}
+
+.memory-levelup-button.disabled {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.4);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.memory-levelup-button .material-icons {
+  font-size: 18px;
+}
+
+/* Max Level Badge */
+.memory-max-level-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.1));
+  border: 2px solid rgba(255, 215, 0, 0.5);
+  border-radius: 12px;
+  color: #ffd700;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.memory-max-level-badge .material-icons {
+  font-size: 28px;
+}
+
+/* Scrollbar Styling */
+.memory-detail-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.memory-detail-content::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.memory-detail-content::-webkit-scrollbar-thumb {
+  background: rgba(79, 209, 197, 0.3);
+  border-radius: 4px;
+}
+
+.memory-detail-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 209, 197, 0.5);
+}
+
+/* Cinematic Video Player Overlay */
+.memory-cinematic-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100000;
+  animation: fadeIn 0.3s ease;
+}
+
+.cinematic-container {
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+  aspect-ratio: 9 / 16;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
+}
+
+.cinematic-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: all 0.2s;
+}
+
+.cinematic-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.cinematic-close .material-icons {
+  font-size: 24px;
+}
+
+.cinematic-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cinematic-title {
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+  padding: 0 20px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .memory-detail-modal {
+    padding: 0;
+  }
+  
+  .memory-detail-content {
+    max-width: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+  
+  .memory-detail-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cinematic-container {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0;
+  }
+}
+

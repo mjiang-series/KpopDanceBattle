@@ -1,0 +1,271 @@
+{
+  "partners": [
+    {
+      "partnerId": "zephyr",
+      "name": "Zephyr",
+      "element": "Ice",
+      "personality": {
+        "traits": ["cool", "mysterious", "protective", "intense"],
+        "voiceStyle": "low and sultry",
+        "archetype": "cold beauty with hidden warmth"
+      },
+      "artRefs": {
+        "portrait": "characters/zephyr_portrait.png",
+        "idle": "characters/zephyr_idle_spritesheet.png",
+        "idleBlink": "characters/zephyr_idle_blink_spritesheet.png",
+        "neutral": "characters/zephyr_neutral.png"
+      },
+      "spriteConfig": {
+        "idle": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 25
+        },
+        "idleBlink": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 5
+        }
+      },
+      "relationshipLevel": 1,
+      "unlockConditions": [
+        {
+          "milestoneId": "zephyr_trust_01",
+          "requiredRelationshipTier": 2,
+          "requiredRelationshipPoints": 100,
+          "requiredPowerScore": 500,
+          "unlocks": {
+            "scenes": ["zephyr_past_reveal"],
+            "voiceCalls": ["zephyr_call_01"],
+            "relationshipBonus": 20
+          }
+        },
+        {
+          "milestoneId": "zephyr_trust_02",
+          "requiredRelationshipTier": 3,
+          "requiredRelationshipPoints": 250,
+          "requiredPowerScore": 1200,
+          "unlocks": {
+            "scenes": ["zephyr_confession"],
+            "voiceCalls": ["zephyr_call_02"],
+            "videoCalls": ["zephyr_video_01"]
+          }
+        }
+      ],
+      "unlockedScenes": [
+        {
+          "sceneId": "zephyr_intro",
+          "viewedAt": null,
+          "voicePlayed": false
+        }
+      ]
+    },
+    {
+      "partnerId": "kai",
+      "name": "Kai",
+      "element": "Fire",
+      "personality": {
+        "traits": ["passionate", "bold", "loyal", "charismatic"],
+        "voiceStyle": "warm and confident",
+        "archetype": "fierce protector with soft heart"
+      },
+      "artRefs": {
+        "portrait": "characters/kai_portrait.png",
+        "idle": "characters/kai_idle_spritesheet.png",
+        "idleBlink": "characters/kai_idle_blink_spritesheet.png",
+        "neutral": "characters/kai_neutral.png"
+      },
+      "spriteConfig": {
+        "idle": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 25
+        },
+        "idleBlink": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 5
+        }
+      },
+      "relationshipLevel": 1,
+      "unlockConditions": [
+        {
+          "milestoneId": "kai_trust_01",
+          "requiredRelationshipTier": 2,
+          "requiredRelationshipPoints": 100,
+          "requiredPowerScore": 500,
+          "unlocks": {
+            "scenes": ["kai_backstory"],
+            "voiceCalls": ["kai_call_01"]
+          }
+        }
+      ],
+      "unlockedScenes": [
+        {
+          "sceneId": "kai_intro",
+          "viewedAt": null,
+          "voicePlayed": false
+        }
+      ]
+    },
+    {
+      "partnerId": "n",
+      "name": "N",
+      "element": "Shadow",
+      "personality": {
+        "traits": ["enigmatic", "cunning", "playful", "observant"],
+        "voiceStyle": "smooth and teasing",
+        "archetype": "mysterious trickster with depth"
+      },
+      "artRefs": {
+        "portrait": "characters/n_portrait.png",
+        "idle": "characters/n_idle_spritesheet.png",
+        "idleBlink": "characters/n_idle_blink_spritesheet.png",
+        "neutral": "characters/n_neutral.png"
+      },
+      "spriteConfig": {
+        "idle": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 25
+        },
+        "idleBlink": {
+          "frameCount": 4,
+          "frameWidth": 720,
+          "frameHeight": 1280,
+          "frameDelay": 5
+        }
+      },
+      "relationshipLevel": 1,
+      "unlockConditions": [
+        {
+          "milestoneId": "n_trust_01",
+          "requiredRelationshipTier": 2,
+          "requiredRelationshipPoints": 100,
+          "requiredPowerScore": 500,
+          "unlocks": {
+            "scenes": ["n_secret"],
+            "voiceCalls": ["n_call_01"]
+          }
+        }
+      ],
+      "unlockedScenes": [
+        {
+          "sceneId": "n_intro",
+          "viewedAt": null,
+          "voicePlayed": false
+        }
+      ]
+    }
+  ],
+  "relationshipTiers": {
+    "tier1": {
+      "requiredPoints": 0,
+      "unlocks": {
+        "features": ["basic_dm"],
+        "content": ["intro_scene"]
+      }
+    },
+    "tier2": {
+      "requiredPoints": 100,
+      "unlocks": {
+        "features": ["voice_calls"],
+        "content": ["personal_story_1"]
+      }
+    },
+    "tier3": {
+      "requiredPoints": 250,
+      "unlocks": {
+        "features": ["video_calls"],
+        "content": ["personal_story_2"]
+      }
+    },
+    "tier4": {
+      "requiredPoints": 500,
+      "unlocks": {
+        "features": ["special_content"],
+        "content": ["deep_connection"]
+      }
+    },
+    "tier5": {
+      "requiredPoints": 1000,
+      "unlocks": {
+        "features": ["exclusive_scenes"],
+        "content": ["confession_route"]
+      }
+    }
+  },
+  "dmTemplates": {
+    "zephyr": {
+      "greeting": [
+        "You made it back safely.",
+        "The club feels different when you're here.",
+        "I was beginning to think you wouldn't show."
+      ],
+      "post_raid_victory": [
+        "Impressive work out there. I expected nothing less.",
+        "You're getting stronger. Good.",
+        "That was... admirable."
+      ],
+      "post_raid_defeat": [
+        "Don't dwell on it. Learn and move forward.",
+        "Even ice cracks under pressure. You'll do better next time.",
+        "Failure is temporary. Your resolve doesn't have to be."
+      ],
+      "relationship_increase": [
+        "Perhaps I've misjudged you.",
+        "You're not what I expected... in a good way.",
+        "I find myself thinking about you more than I should."
+      ]
+    },
+    "kai": {
+      "greeting": [
+        "Finally! I've been waiting for you!",
+        "Ready to take on the world together?",
+        "You always know how to make my day better."
+      ],
+      "post_raid_victory": [
+        "That's what I'm talking about! We crushed them!",
+        "You were on fire out there! ...Well, I was literally on fire.",
+        "We make an incredible team!"
+      ],
+      "post_raid_defeat": [
+        "Hey, don't let it get you down. We'll get 'em next time!",
+        "Every loss is just practice for our next win.",
+        "I've got your back, no matter what."
+      ],
+      "relationship_increase": [
+        "You're becoming really important to me.",
+        "I feel like I can be myself around you.",
+        "There's no one else I'd rather fight alongside."
+      ]
+    },
+    "n": {
+      "greeting": [
+        "Well, well... look who decided to grace me with their presence.",
+        "Missed me? Of course you did.",
+        "I've been waiting in the shadows for you."
+      ],
+      "post_raid_victory": [
+        "Exquisite. You're learning my style.",
+        "That was almost as beautiful as I am.",
+        "We danced with danger and won. How thrilling."
+      ],
+      "post_raid_defeat": [
+        "Setbacks make victory all the sweeter, darling.",
+        "Consider this a lesson in humility.",
+        "You're fascinating even in defeat."
+      ],
+      "relationship_increase": [
+        "You're full of surprises. I like that.",
+        "Perhaps you've earned a peek behind my mask.",
+        "You're dangerously close to knowing the real me."
+      ]
+    }
+  }
+}

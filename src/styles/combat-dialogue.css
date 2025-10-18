@@ -1,0 +1,269 @@
+/* Combat Dialogue - VN Style Overlay */
+.combat-dialogue-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease-out;
+  cursor: pointer;
+}
+
+.combat-dialogue-vn-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 20px;
+}
+
+/* Character Portrait - Like VN Scene */
+.combat-dialogue-character {
+  position: absolute;
+  bottom: -15%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: character-fade-in 0.5s ease-out;
+  height: 110vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.combat-dialogue-character img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 30px rgba(0, 255, 255, 0.3));
+}
+
+/* Dialogue Box - Like VN Scene */
+.combat-dialogue-box {
+  position: relative;
+  z-index: 3;
+  width: 90%;
+  max-width: 800px;
+  background: linear-gradient(135deg, rgba(10, 10, 30, 0.95), rgba(20, 20, 50, 0.95));
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  border-radius: 16px;
+  padding: 24px 32px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  animation: slideUp 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.combat-dialogue-speaker-name {
+  font-size: 16px;
+  font-weight: 800;
+  color: #00ffff;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 12px;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+.combat-dialogue-text-vn {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.combat-dialogue-continue {
+  text-align: right;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  animation: pulse 1.5s infinite;
+  font-style: italic;
+}
+
+@keyframes character-fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* Old bubble styles - kept for backward compatibility but deprecated */
+.combat-dialogue {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.92);
+  border: 2px solid #00ffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  max-width: 500px;
+  z-index: 1100;
+  animation: slideInDialogue 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  opacity: 1;
+  transition: opacity 0.3s ease-out;
+  box-shadow: 0 4px 20px rgba(0, 255, 255, 0.3);
+}
+
+.combat-dialogue-player {
+  border-color: #00ffff;
+}
+
+.combat-dialogue-partner {
+  border-color: #ff00ff;
+}
+
+.combat-dialogue-enemy {
+  border-color: #ff0000;
+}
+
+.combat-dialogue-narrator {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  text-align: center;
+  font-style: italic;
+}
+
+.combat-dialogue-speaker {
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 8px currentColor;
+}
+
+.combat-dialogue-narrator .combat-dialogue-speaker {
+  display: none;
+}
+
+.combat-dialogue-text {
+  font-size: 15px;
+  color: #ffffff;
+  line-height: 1.5;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+@keyframes slideInDialogue {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Mobile adjustments for VN-style */
+@media (max-width: 768px) {
+  .combat-dialogue-character {
+    height: 105vh;
+    bottom: -12%;
+  }
+  
+  .combat-dialogue-box {
+    padding: 20px 24px;
+  }
+  
+  .combat-dialogue-speaker-name {
+    font-size: 14px;
+  }
+  
+  .combat-dialogue-text-vn {
+    font-size: 16px;
+  }
+  
+  .combat-dialogue-continue {
+    font-size: 12px;
+  }
+}
+
+/* Landscape mobile adjustments for VN-style */
+@media (max-width: 896px) and (orientation: landscape) {
+  .combat-dialogue-character {
+    height: 120vh;
+    bottom: -18%;
+  }
+  
+  .combat-dialogue-box {
+    max-width: 600px;
+    padding: 16px 20px;
+  }
+  
+  .combat-dialogue-speaker-name {
+    font-size: 13px;
+  }
+  
+  .combat-dialogue-text-vn {
+    font-size: 15px;
+  }
+  
+  .combat-dialogue-continue {
+    font-size: 11px;
+  }
+}
+
+/* Old bubble mobile adjustments - deprecated */
+@media (max-width: 768px) {
+  .combat-dialogue {
+    max-width: 85%;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .combat-dialogue-speaker {
+    font-size: 11px;
+  }
+
+  .combat-dialogue-text {
+    font-size: 13px;
+  }
+}
+
+/* Old bubble landscape mobile adjustments - deprecated */
+@media (max-width: 896px) and (orientation: landscape) {
+  .combat-dialogue {
+    max-width: 400px;
+    padding: 10px 14px;
+  }
+
+  .combat-dialogue-speaker {
+    font-size: 10px;
+  }
+
+  .combat-dialogue-text {
+    font-size: 12px;
+  }
+}
+

@@ -1,0 +1,270 @@
+/* Persistent Header - Kpop Demon Raids Dark Neon Theme */
+
+.persistent-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--header-height, 72px);
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  z-index: var(--z-header, 1000);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Left Section */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  max-width: 33%;
+}
+
+/* Center Section */
+.header-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+/* Right Section */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  max-width: 33%;
+  justify-content: flex-end;
+}
+
+/* Back Button - Matches change-partner-button styling */
+.header-back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: rgba(255, 0, 255, 0.1);
+  border: 2px solid rgba(255, 0, 255, 0.4);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.header-back-btn .material-symbols-outlined {
+  font-size: 20px;
+  color: #00ffff !important;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.8)) !important;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.header-back-btn:hover {
+  background: rgba(255, 0, 255, 0.2);
+  border-color: rgba(255, 0, 255, 0.6);
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+  transform: scale(1.05);
+}
+
+.header-back-btn:active {
+  transform: scale(0.98);
+}
+
+/* Page Title - Matches hq-player-name styling exactly */
+.header-page-title {
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(79, 209, 197, 0.5);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Currency Display */
+.header-currencies {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.currency-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.currency-item:hover {
+  background: rgba(0, 0, 0, 0.5);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.currency-item .material-symbols-outlined {
+  font-size: 18px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+/* Premium Currency (Diamonds) */
+.currency-diamonds .material-symbols-outlined {
+  color: #00ffff;
+  filter: drop-shadow(0 0 6px rgba(0, 255, 255, 0.6));
+}
+
+/* Gacha Currency (Tickets) */
+.currency-tickets .material-symbols-outlined {
+  color: #ff00ff;
+  filter: drop-shadow(0 0 6px rgba(255, 0, 255, 0.6));
+}
+
+.currency-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  min-width: 30px;
+  text-align: right;
+}
+
+/* Action Buttons */
+.header-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: rgba(255, 0, 255, 0.1);
+  border: 2px solid rgba(255, 0, 255, 0.4);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.header-action-btn .material-symbols-outlined {
+  font-size: 20px;
+  color: #00ffff !important;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.8)) !important;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.header-action-btn:hover {
+  background: rgba(255, 0, 255, 0.2);
+  border-color: rgba(255, 0, 255, 0.6);
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+  transform: scale(1.05);
+}
+
+.header-action-btn:active {
+  transform: scale(0.98);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+  .persistent-header {
+    height: calc(var(--header-height, 72px) - 8px);
+    padding: 8px 12px;
+  }
+  
+  .header-back-btn,
+  .header-action-btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .header-back-btn .material-symbols-outlined,
+  .header-action-btn .material-symbols-outlined {
+    font-size: 18px;
+    filter: drop-shadow(0 0 6px rgba(0, 255, 255, 0.8)) !important;
+  }
+  
+  .header-page-title {
+    font-size: 14px;
+  }
+  
+  .currency-item {
+    padding: 4px 10px;
+    gap: 4px;
+  }
+  
+  .currency-item .material-symbols-outlined {
+    font-size: 16px;
+  }
+  
+  .currency-value {
+    font-size: 13px;
+  }
+  
+  .header-left,
+  .header-right {
+    gap: 8px;
+  }
+}
+
+/* Landscape Mode */
+@media (max-height: 600px) {
+  .persistent-header {
+    height: 56px;
+    padding: 6px 12px;
+  }
+  
+  .header-back-btn,
+  .header-action-btn {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .header-back-btn .material-symbols-outlined,
+  .header-action-btn .material-symbols-outlined {
+    font-size: 16px;
+    filter: drop-shadow(0 0 5px rgba(0, 255, 255, 0.8)) !important;
+  }
+  
+  .header-page-title {
+    font-size: 13px;
+  }
+}
+
+/* Focus States for Accessibility */
+.header-back-btn:focus,
+.header-action-btn:focus {
+  outline: 2px solid var(--neon-cyan, #00ffff);
+  outline-offset: 4px;
+}
+
+.header-back-btn:focus:not(:focus-visible),
+.header-action-btn:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Screen Padding for Header */
+.screen.with-unified-nav.has-header .screen-content {
+  padding-top: calc(var(--header-height, 72px) + 12px);
+}
+
+@media (max-width: 767px) {
+  .screen.with-unified-nav.has-header .screen-content {
+    padding-top: calc(var(--header-height, 72px) - 8px + 12px);
+  }
+}
+
+@media (max-height: 600px) {
+  .screen.with-unified-nav.has-header .screen-content {
+    padding-top: calc(56px + 8px);
+  }
+}

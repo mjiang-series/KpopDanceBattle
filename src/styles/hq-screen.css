@@ -1,0 +1,547 @@
+/* HQ Screen Styles - Light Neon Theme */
+/* Main Menu for KpopMafiaRaids */
+
+/* Material Symbols Styling */
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 1,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+
+/* Override unified nav scrolling for HQ screen */
+#hq.screen.with-unified-nav {
+  overflow-y: hidden !important;
+  overflow-x: hidden !important;
+}
+
+#hq {
+  /* Apply light theme */
+  background: var(--bg-primary);
+  /* Fullscreen immersive experience */
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  padding-bottom: 0 !important;
+  overflow: hidden !important;
+}
+
+#hq .screen-content {
+  /* Remove default padding for fullscreen experience */
+  padding: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden !important;
+  max-height: 100vh;
+  max-height: 100dvh;
+}
+
+.hq-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hq-background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Embedded Player Info (top-left) */
+.hq-player-info {
+  position: absolute;
+  top: calc(var(--safe-area-top, 0px) + 16px); 
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 150;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hq-player-avatar {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: visible;
+  border: 2px solid var(--neon-cyan);
+  box-shadow: var(--glow-cyan);
+  flex-shrink: 0;
+}
+
+.hq-player-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hq-player-level-badge {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  background: linear-gradient(135deg, var(--neon-cyan), var(--neon-blue));
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #000;
+  text-shadow: none;
+  box-shadow: 0 2px 8px rgba(79, 209, 197, 0.5);
+  white-space: nowrap;
+}
+
+.hq-player-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.hq-player-name {
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(79, 209, 197, 0.5);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Change Partner Icon (top-right, before Home button) - Adopt raid-change-button styling */
+.change-partner-button {
+  margin-left: 8px; /* Space from music button */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  background: rgba(255, 0, 255, 0.1);
+  border: 2px solid rgba(255, 0, 255, 0.4);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.change-partner-button .material-symbols-outlined {
+  font-size: 20px;
+  color: #00ffff;
+}
+
+.change-partner-button:hover {
+  background: rgba(255, 0, 255, 0.2);
+  border-color: rgba(255, 0, 255, 0.6);
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+}
+
+.change-partner-button:active {
+  transform: scale(0.98);
+}
+
+/* Home Button (top-right, after Change Partner) - Adopt raid-change-button styling */
+.hq-home-button {
+  margin-left: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  background: rgba(255, 0, 255, 0.1);
+  border: 2px solid rgba(255, 0, 255, 0.4);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hq-home-button .material-symbols-outlined {
+  font-size: 20px;
+  color: #00ffff;
+}
+
+.hq-home-button:hover {
+  background: rgba(255, 0, 255, 0.2);
+  border-color: rgba(255, 0, 255, 0.6);
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+}
+
+.hq-home-button:active {
+  transform: scale(0.98);
+}
+
+/* Floating Leaderboard - Adopt raid section styling */
+.floating-leaderboard {
+  position: absolute !important;
+  /* Player-info is at top + 32px, with ~64px height, so we position at top + 32px + 64px + 12px gap */
+  top: calc(var(--safe-area-top, 0px) + 108px) !important;
+  right: 16px !important;
+  width: 280px !important; /* Wider to show full playerID */
+  background: rgba(26, 26, 46, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  border: 2px solid rgba(255, 0, 255, 0.3);
+  box-shadow: 0 4px 16px rgba(255, 0, 255, 0.2);
+  z-index: 50;
+  overflow: hidden;
+  transition: all var(--transition-medium);
+}
+
+.floating-leaderboard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(255, 0, 255, 0.3);
+}
+
+.leaderboard-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 0, 255, 0.2);
+  font-size: 14px;
+  font-weight: 600;
+  color: #00ffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.leaderboard-header .material-icons {
+  font-size: 20px;
+  color: #FFD700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.leaderboard-entries {
+  padding: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.leaderboard-entry {
+  display: grid;
+  grid-template-columns: 32px 1fr 70px; /* More space for score column */
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  margin-bottom: 4px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 0, 255, 0.1);
+  transition: all var(--transition-fast);
+}
+
+.leaderboard-entry:hover {
+  background: rgba(255, 0, 255, 0.1);
+  border-color: rgba(255, 0, 255, 0.2);
+}
+
+.leaderboard-entry--personal {
+  background: rgba(0, 255, 255, 0.15);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.leaderboard-entry .rank {
+  font-weight: 700;
+  color: #FFD700;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.leaderboard-entry .name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: rgba(255, 255, 255, 0.9);
+  min-width: 0; /* Allow flex item to shrink below content size */
+}
+
+.leaderboard-entry .score {
+  text-align: right;
+  font-weight: 600;
+  color: #00ffff;
+}
+
+/* Partner Display Area */
+.partner-display {
+  position: fixed;
+  bottom: calc(var(--bottom-nav-height, 72px) + 60px);
+  left: 0 !important;
+  right: 0 !important;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 100%;
+  height: calc(100% - 200px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+  z-index: 100;
+  pointer-events: all;
+  cursor: pointer;
+}
+
+.partner-canvas {
+  /* Size set via JS to match frame dimensions exactly */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.2));
+  transition: transform var(--transition-medium);
+  pointer-events: none;
+  /* Ensure canvas is centered - force override inline styles */
+  display: block !important;
+  margin: 0 auto !important;
+  position: relative !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  /* Lock size across all screen sizes - maintain desktop size on mobile */
+  width: auto !important;
+  height: auto !important;
+  max-height: 1000px !important;
+  min-height: 1000px !important;
+}
+
+.partner-display:active .partner-canvas {
+  transform: translateX(-50%) scale(0.98) !important;
+}
+
+/* Dance Button (Primary - cyan) */
+.dance-button {
+  position: fixed;
+  bottom: calc(72px + 16px);
+  left: 50%;
+  transform: translateX(calc(-50% - 110px)); /* Offset left to make room for edit button */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.95), rgba(0, 128, 255, 0.95));
+  backdrop-filter: blur(20px);
+  border: 2px solid var(--neon-cyan);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg), 0 0 20px rgba(0, 255, 255, 0.4);
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all var(--transition-medium);
+  z-index: 150;
+}
+
+.dance-button .material-icons-outlined {
+  font-size: 24px;
+  color: #000;
+  filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.6));
+}
+
+.dance-button:hover {
+  transform: translateX(calc(-50% - 110px)) translateY(-2px) scale(1.02);
+  box-shadow: var(--shadow-lg), 0 0 30px rgba(0, 255, 255, 0.6);
+}
+
+.dance-button:active {
+  transform: translateX(calc(-50% - 110px)) scale(0.98);
+}
+
+/* Create Edit Button (Secondary - orange/yellow) */
+.edit-button {
+  position: fixed;
+  bottom: calc(72px + 16px);
+  left: 50%;
+  transform: translateX(calc(-50% + 110px)); /* Offset right to make room for dance button */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, rgba(255, 170, 0, 0.95), rgba(255, 128, 0, 0.95));
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 170, 0, 0.8);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg), 0 0 20px rgba(255, 170, 0, 0.4);
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all var(--transition-medium);
+  z-index: 150;
+}
+
+.edit-button .material-icons-outlined {
+  font-size: 24px;
+  color: #000;
+  filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.6));
+}
+
+.edit-button:hover {
+  transform: translateX(calc(-50% + 110px)) translateY(-2px) scale(1.02);
+  box-shadow: var(--shadow-lg), 0 0 30px rgba(255, 170, 0, 0.6);
+}
+
+.edit-button:active {
+  transform: translateX(calc(-50% + 110px)) scale(0.98);
+}
+
+/* Responsive adjustments */
+@media (max-width: 390px) {
+  .hq-player-info {
+    top: calc(var(--safe-area-top, 0px) + 24px); /* Adjusted for mobile */
+    left: 12px;
+    right: 12px;
+    padding: 6px;
+    gap: 8px;
+  }
+  
+  .floating-leaderboard {
+    width: 240px !important; /* Wider for full playerID on mobile too */
+    /* Player-info is smaller on mobile: top + 24px + ~56px height + 8px gap */
+    top: calc(var(--safe-area-top, 0px) + 88px) !important;
+  }
+  
+  .hq-player-avatar {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .hq-player-level-badge {
+    font-size: 10px;
+    padding: 2px 5px;
+  }
+  
+  .hq-player-name {
+    font-size: 14px;
+  }
+  
+  .hq-home-button {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .hq-home-button .material-symbols-outlined {
+    font-size: 18px;
+  }
+  
+  .change-partner-button {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .change-partner-button .material-symbols-outlined {
+    font-size: 18px;
+  }
+  
+  .dance-button,
+  .edit-button {
+    padding: 12px 24px;
+    font-size: var(--font-sm);
+  }
+  
+  /* Stack buttons vertically on small screens */
+  .dance-button {
+    transform: translateX(-50%);
+    bottom: calc(72px + 80px);
+  }
+  
+  .dance-button:hover {
+    transform: translateX(-50%) translateY(-2px) scale(1.02);
+  }
+  
+  .dance-button:active {
+    transform: translateX(-50%) scale(0.98);
+  }
+  
+  .edit-button {
+    transform: translateX(-50%);
+    bottom: calc(72px + 16px);
+  }
+  
+  .edit-button:hover {
+    transform: translateX(-50%) translateY(-2px) scale(1.02);
+  }
+  
+  .edit-button:active {
+    transform: translateX(-50%) scale(0.98);
+  }
+}
+
+/* Mobile - ensure full width and centering, maintain size */
+@media (max-width: 767px) {
+  .partner-display {
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+  
+  .partner-canvas {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    /* Maintain desktop size on mobile */
+    max-height: 1000px !important;
+    min-height: 1000px !important;
+  }
+}
+
+/* Desktop - max-width constraint for centered layout */
+@media (min-width: 768px) {
+  .partner-display {
+    max-width: 600px;
+  }
+}
+
+/* Animations */
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.floating-leaderboard {
+  animation: float-gentle 8s ease-in-out infinite;
+}
+
+/* Accessibility */
+.hq-home-button:focus,
+.change-partner-button:focus,
+.dance-button:focus,
+.edit-button:focus {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 4px;
+}
+
+.hq-home-button:focus:not(:focus-visible),
+.change-partner-button:focus:not(:focus-visible),
+.dance-button:focus:not(:focus-visible),
+.edit-button:focus:not(:focus-visible) {
+  outline: none;
+}

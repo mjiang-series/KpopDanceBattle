@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 2 Intro Cinematic</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+        .cinematic-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+        }
+        .cinematic-frame {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .cinematic-frame.active {
+            opacity: 1;
+        }
+        .title-card {
+            position: absolute;
+            font-size: 3em;
+            font-weight: bold;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+            z-index: 11;
+            text-shadow: 0 0 15px rgba(0, 255, 255, 0.8), 0 0 25px rgba(255, 0, 255, 0.8);
+        }
+        .title-card.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .skip-button {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <div class="cinematic-container" id="cinematic-container">
+        <div class="cinematic-frame" id="frame-0" style="background-image: url('./chapter2_frames/generated_20251011_00063.png');"></div>
+        <div class="cinematic-frame" id="frame-1" style="background-image: url('./chapter2_frames/generated_20251011_00225.png');"></div>
+        <div class="cinematic-frame" id="frame-2" style="background-image: url('./chapter2_frames/generated_20251011_00244.png');"></div>
+        <div class="cinematic-frame" id="frame-3" style="background-image: url('./chapter2_frames/generated_20251011_00114.png');"></div>
+        <div class="title-card" id="title-card">CHAPTER 2: ECHOES</div>
+        <button class="skip-button" id="skip-button">SKIP</button>
+    </div>
+
+    <audio id="door-audio" src="./audio/door_creak.mp3" preload="auto"></audio>
+    <audio id="breath-audio" src="./audio/sharp_breath.mp3" preload="auto"></audio>
+    <audio id="title-sting-audio" src="./audio/title_sting.mp3" preload="auto"></audio>
+
+    <script>
+        const frames = document.querySelectorAll('.cinematic-frame');
+        const titleCard = document.getElementById('title-card');
+        const skipButton = document.getElementById('skip-button');
+        const doorAudio = document.getElementById('door-audio');
+        const breathAudio = document.getElementById('breath-audio');
+        const titleStingAudio = document.getElementById('title-sting-audio');
+        let currentFrame = 0;
+        let cinematicTimeout;
+
+        function showFrame(index) {
+            frames.forEach((frame, i) => {
+                frame.classList.remove('active');
+                if (i === index) {
+                    frame.classList.add('active');
+                }
+            });
+        }
+
+        function playCinematic() {
+            skipButton.addEventListener('click', skipCinematic);
+
+            // Frame 0: Group shot - safehouse door opening
+            showFrame(0);
+            if (doorAudio) {
+                doorAudio.play();
+            }
+            cinematicTimeout = setTimeout(() => {
+                // Frame 1: N with crossed arms
+                showFrame(1);
+                cinematicTimeout = setTimeout(() => {
+                    // Frame 2: Kai's averted gaze
+                    showFrame(2);
+                    if (breathAudio) {
+                        breathAudio.play();
+                    }
+                    cinematicTimeout = setTimeout(() => {
+                        // Frame 3: Zephyr worried
+                        showFrame(3);
+                        cinematicTimeout = setTimeout(() => {
+                            // Title card slam
+                            document.body.style.backgroundColor = 'black';
+                            frames.forEach(f => f.classList.remove('active'));
+                            titleCard.classList.add('active');
+                            if (titleStingAudio) {
+                                titleStingAudio.play();
+                            }
+                            cinematicTimeout = setTimeout(() => {
+                                // End cinematic
+                                window.parent.postMessage('cinematic_complete', '*');
+                            }, 3000); // Title card display duration
+                        }, 2500); // Frame 3 duration
+                    }, 2500); // Frame 2 duration
+                }, 2000); // Frame 1 duration
+            }, 2500); // Frame 0 duration
+        }
+
+        function skipCinematic() {
+            clearTimeout(cinematicTimeout);
+            if (doorAudio) doorAudio.pause();
+            if (breathAudio) breathAudio.pause();
+            if (titleStingAudio) titleStingAudio.pause();
+            window.parent.postMessage('cinematic_complete', '*');
+        }
+
+        document.addEventListener('DOMContentLoaded', playCinematic);
+    </script>
+</body>
+</html>
+

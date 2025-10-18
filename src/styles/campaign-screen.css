@@ -1,0 +1,379 @@
+/* Campaign Screen Styles - Light Neon Theme */
+
+#campaign {
+  /* Fullscreen immersive experience like HQ */
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  padding-bottom: 0 !important;
+  background: #0a0a0a;
+}
+
+#campaign .screen-content {
+  /* Remove default padding for fullscreen experience */
+  padding: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+}
+
+.campaign-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+.campaign-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.campaign-background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.campaign-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  padding-top: calc(var(--header-height, 60px) + 24px);
+}
+
+/* Chapter Selector */
+.campaign-chapter-selector {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+.campaign-chapter-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid rgba(0, 255, 255, 0.3);
+  background: rgba(0, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.campaign-chapter-btn .material-icons {
+  font-size: 20px;
+  color: #00ffff;
+}
+
+.campaign-chapter-btn .chapter-number {
+  font-size: 12px;
+  font-weight: 700;
+  color: #00ffff;
+}
+
+.campaign-chapter-btn:hover:not(:disabled) {
+  background: rgba(0, 255, 255, 0.2);
+  border-color: #00ffff;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  transform: scale(1.1);
+}
+
+.campaign-chapter-btn.active {
+  background: rgba(0, 255, 255, 0.3);
+  border-color: #00ffff;
+  border-width: 4px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.8);
+}
+
+.campaign-chapter-btn.active .material-icons,
+.campaign-chapter-btn.active .chapter-number {
+  color: #ffffff;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 255, 1));
+}
+
+.campaign-chapter-btn.completed {
+  border-color: rgba(0, 255, 100, 0.5);
+}
+
+.campaign-chapter-btn.completed .material-icons {
+  color: #00ff66;
+}
+
+.campaign-chapter-btn.locked {
+  border-color: rgba(100, 100, 100, 0.3);
+  background: rgba(50, 50, 50, 0.1);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.campaign-chapter-btn.locked .material-icons,
+.campaign-chapter-btn.locked .chapter-number {
+  color: #666;
+}
+
+.campaign-chapter-header {
+  text-align: center;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba(255, 0, 255, 0.2), rgba(0, 255, 255, 0.2));
+  border-radius: 16px;
+  margin: 0 20px 20px;
+  box-shadow: 0 4px 16px rgba(255, 0, 255, 0.3);
+  border: 2px solid rgba(0, 255, 255, 0.5);
+}
+
+.campaign-chapter-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.campaign-chapter-subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #00ffff;
+  margin: 0;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+/* Node Graph */
+.campaign-node-graph {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 100px);
+}
+
+.campaign-connection-line {
+  z-index: 1;
+}
+
+/* Campaign Nodes */
+.campaign-node {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.campaign-node-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.3), rgba(255, 0, 255, 0.3));
+  border: 3px solid rgba(0, 255, 255, 0.6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.campaign-node-icon .material-icons {
+  font-size: 40px;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+.campaign-node:hover .campaign-node-icon {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.8);
+  border-color: #00ffff;
+}
+
+/* Node Types */
+.campaign-node-vn .campaign-node-icon {
+  background: linear-gradient(135deg, rgba(255, 0, 255, 0.4), rgba(255, 105, 180, 0.4));
+  border-color: rgba(255, 0, 255, 0.7);
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.campaign-node-vn:hover .campaign-node-icon {
+  box-shadow: 0 0 30px rgba(255, 0, 255, 0.8);
+  border-color: #ff00ff;
+}
+
+.campaign-node-combat .campaign-node-icon {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.4), rgba(255, 140, 0, 0.4));
+  border-color: rgba(255, 215, 0, 0.7);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.campaign-node-combat:hover .campaign-node-icon {
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+  border-color: #ffd700;
+}
+
+.campaign-node-boss .campaign-node-icon {
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.5), rgba(139, 0, 0, 0.5));
+  border-color: rgba(255, 0, 0, 0.8);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+  animation: boss-pulse 2s ease-in-out infinite;
+}
+
+.campaign-node-boss:hover .campaign-node-icon {
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.9);
+  border-color: #ff0000;
+}
+
+@keyframes boss-pulse {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.8);
+  }
+}
+
+/* Node States */
+.campaign-node-cleared .campaign-node-icon {
+  background: linear-gradient(135deg, rgba(0, 255, 0, 0.3), rgba(0, 200, 0, 0.3));
+  border-color: rgba(0, 255, 0, 0.7);
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+}
+
+.campaign-node-cleared .campaign-node-check {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 30px;
+  height: 30px;
+  background: rgba(0, 255, 0, 0.9);
+  border: 2px solid #00ff00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.8);
+}
+
+.campaign-node-check .material-icons {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.campaign-node-locked {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.campaign-node-locked .campaign-node-icon {
+  background: rgba(128, 128, 128, 0.3);
+  border-color: rgba(128, 128, 128, 0.5);
+  box-shadow: none;
+}
+
+.campaign-node-lock {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+}
+
+.campaign-node-lock .material-icons {
+  font-size: 24px;
+  color: #cccccc;
+}
+
+.campaign-node-gated .campaign-node-icon {
+  background: linear-gradient(135deg, rgba(255, 255, 0, 0.3), rgba(255, 165, 0, 0.3));
+  border-color: rgba(255, 255, 0, 0.6);
+  box-shadow: 0 0 15px rgba(255, 255, 0, 0.5);
+}
+
+/* Node Requirements */
+.campaign-node-requirements {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid rgba(255, 255, 0, 0.6);
+  border-radius: 12px;
+  padding: 8px 12px;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  z-index: 12;
+}
+
+.requirement-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffff00;
+}
+
+.requirement-item .material-icons {
+  font-size: 16px;
+  color: #ffff00;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .campaign-node {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .campaign-node-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .campaign-node-icon .material-icons {
+    font-size: 30px;
+  }
+  
+  .campaign-chapter-title {
+    font-size: 20px;
+  }
+  
+  .campaign-node-check {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .campaign-node-check .material-icons {
+    font-size: 16px;
+  }
+}
+

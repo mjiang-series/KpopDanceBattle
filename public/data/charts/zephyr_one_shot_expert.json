@@ -1,0 +1,3859 @@
+{
+  "songId": "zephyr_one_shot",
+  "difficulty": "EXPERT",
+  "chartVersion": "2.0.0",
+  "noteCount": 550,
+  "maxCombo": 550,
+  "notes": [
+    {
+      "id": "note_0",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 1941,
+      "duration": 0
+    },
+    {
+      "id": "note_1",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 2348,
+      "duration": 0
+    },
+    {
+      "id": "note_2",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 2745,
+      "duration": 0
+    },
+    {
+      "id": "note_3",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 3016,
+      "duration": 0
+    },
+    {
+      "id": "note_4",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 3179,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_20",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 3179,
+      "duration": 0
+    },
+    {
+      "id": "note_5",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 3480,
+      "duration": 0
+    },
+    {
+      "id": "note_6",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 3994,
+      "duration": 0
+    },
+    {
+      "id": "note_7",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 4157,
+      "duration": 0
+    },
+    {
+      "id": "note_8",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 4435,
+      "duration": 0
+    },
+    {
+      "id": "note_9",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 4751,
+      "duration": 0
+    },
+    {
+      "id": "note_10",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 5134,
+      "duration": 0
+    },
+    {
+      "id": "note_11",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 5420,
+      "duration": 0
+    },
+    {
+      "id": "note_12",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 5837,
+      "duration": 0
+    },
+    {
+      "id": "note_13",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 6236,
+      "duration": 0
+    },
+    {
+      "id": "note_14",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 6494,
+      "duration": 0
+    },
+    {
+      "id": "note_15",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 6826,
+      "duration": 0
+    },
+    {
+      "id": "note_16",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 7069,
+      "duration": 0
+    },
+    {
+      "id": "note_17",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 7476,
+      "duration": 0
+    },
+    {
+      "id": "note_18",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 7628,
+      "duration": 0
+    },
+    {
+      "id": "note_19",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 8016,
+      "duration": 0
+    },
+    {
+      "id": "note_20",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 8325,
+      "duration": 0
+    },
+    {
+      "id": "note_21",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 8612,
+      "duration": 0
+    },
+    {
+      "id": "note_22",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 8987,
+      "duration": 0
+    },
+    {
+      "id": "note_23",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 9374,
+      "duration": 0
+    },
+    {
+      "id": "note_24",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 9595,
+      "duration": 0
+    },
+    {
+      "id": "note_25",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 9958,
+      "duration": 0
+    },
+    {
+      "id": "note_26",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 10243,
+      "duration": 0
+    },
+    {
+      "id": "note_27",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 10478,
+      "duration": 0
+    },
+    {
+      "id": "note_28",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 10936,
+      "duration": 0
+    },
+    {
+      "id": "note_29",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 11270,
+      "duration": 0
+    },
+    {
+      "id": "note_30",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 11497,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_26",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 11497,
+      "duration": 0
+    },
+    {
+      "id": "note_31",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 11780,
+      "duration": 0
+    },
+    {
+      "id": "note_32",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 12165,
+      "duration": 0
+    },
+    {
+      "id": "note_33",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 12498,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_3",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 12498,
+      "duration": 0
+    },
+    {
+      "id": "note_34",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 12705,
+      "duration": 0
+    },
+    {
+      "id": "note_35",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 13130,
+      "duration": 0
+    },
+    {
+      "id": "note_36",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 13415,
+      "duration": 0
+    },
+    {
+      "id": "note_37",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 13805,
+      "duration": 0
+    },
+    {
+      "id": "note_38",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 14049,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_32",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 14049,
+      "duration": 0
+    },
+    {
+      "id": "note_39",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 14445,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_14",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 14445,
+      "duration": 0
+    },
+    {
+      "id": "note_40",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 14630,
+      "duration": 0
+    },
+    {
+      "id": "note_41",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 15040,
+      "duration": 0
+    },
+    {
+      "id": "note_42",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 15307,
+      "duration": 0
+    },
+    {
+      "id": "note_43",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 15604,
+      "duration": 0
+    },
+    {
+      "id": "note_44",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 15869,
+      "duration": 0
+    },
+    {
+      "id": "note_45",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 16245,
+      "duration": 0
+    },
+    {
+      "id": "note_46",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 16682,
+      "duration": 0
+    },
+    {
+      "id": "note_47",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 16826,
+      "duration": 0
+    },
+    {
+      "id": "note_48",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 17270,
+      "duration": 0
+    },
+    {
+      "id": "note_49",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 17509,
+      "duration": 0
+    },
+    {
+      "id": "note_50",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 17969,
+      "duration": 0
+    },
+    {
+      "id": "note_51",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 18178,
+      "duration": 0
+    },
+    {
+      "id": "note_52",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 18563,
+      "duration": 0
+    },
+    {
+      "id": "note_53",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 18736,
+      "duration": 0
+    },
+    {
+      "id": "note_54",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 19053,
+      "duration": 0
+    },
+    {
+      "id": "note_55",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 19441,
+      "duration": 0
+    },
+    {
+      "id": "note_56",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 19719,
+      "duration": 0
+    },
+    {
+      "id": "note_57",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 20104,
+      "duration": 0
+    },
+    {
+      "id": "note_58",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 20469,
+      "duration": 0
+    },
+    {
+      "id": "note_59",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 20774,
+      "duration": 0
+    },
+    {
+      "id": "note_60",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 21019,
+      "duration": 0
+    },
+    {
+      "id": "note_61",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 21281,
+      "duration": 0
+    },
+    {
+      "id": "note_62",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 21717,
+      "duration": 0
+    },
+    {
+      "id": "note_63",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 22004,
+      "duration": 0
+    },
+    {
+      "id": "note_64",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 22290,
+      "duration": 0
+    },
+    {
+      "id": "note_65",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 22569,
+      "duration": 0
+    },
+    {
+      "id": "note_66",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 22901,
+      "duration": 0
+    },
+    {
+      "id": "note_67",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 23228,
+      "duration": 0
+    },
+    {
+      "id": "note_68",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 23525,
+      "duration": 0
+    },
+    {
+      "id": "note_69",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 24011,
+      "duration": 0
+    },
+    {
+      "id": "note_70",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 24199,
+      "duration": 0
+    },
+    {
+      "id": "note_71",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 24490,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_16",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 24490,
+      "duration": 0
+    },
+    {
+      "id": "note_72",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 24793,
+      "duration": 0
+    },
+    {
+      "id": "note_73",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 25263,
+      "duration": 0
+    },
+    {
+      "id": "note_74",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 25461,
+      "duration": 0
+    },
+    {
+      "id": "note_75",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 25933,
+      "duration": 0
+    },
+    {
+      "id": "note_76",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 26148,
+      "duration": 0
+    },
+    {
+      "id": "note_77",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 26413,
+      "duration": 0
+    },
+    {
+      "id": "note_78",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 26821,
+      "duration": 0
+    },
+    {
+      "id": "note_79",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 27162,
+      "duration": 0
+    },
+    {
+      "id": "note_80",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 27459,
+      "duration": 0
+    },
+    {
+      "id": "note_81",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 27829,
+      "duration": 0
+    },
+    {
+      "id": "note_82",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 28024,
+      "duration": 0
+    },
+    {
+      "id": "note_83",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 28290,
+      "duration": 0
+    },
+    {
+      "id": "note_84",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 28627,
+      "duration": 0
+    },
+    {
+      "id": "note_85",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 29033,
+      "duration": 0
+    },
+    {
+      "id": "note_86",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 29364,
+      "duration": 0
+    },
+    {
+      "id": "note_87",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 29670,
+      "duration": 0
+    },
+    {
+      "id": "note_88",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 29916,
+      "duration": 0
+    },
+    {
+      "id": "note_89",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 30231,
+      "duration": 0
+    },
+    {
+      "id": "note_90",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 30642,
+      "duration": 0
+    },
+    {
+      "id": "note_91",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 30953,
+      "duration": 0
+    },
+    {
+      "id": "note_92",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 31296,
+      "duration": 0
+    },
+    {
+      "id": "note_93",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 31603,
+      "duration": 0
+    },
+    {
+      "id": "note_94",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 31961,
+      "duration": 0
+    },
+    {
+      "id": "note_95",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 32092,
+      "duration": 0
+    },
+    {
+      "id": "note_96",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 32408,
+      "duration": 0
+    },
+    {
+      "id": "note_97",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 32870,
+      "duration": 0
+    },
+    {
+      "id": "note_98",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 33100,
+      "duration": 0
+    },
+    {
+      "id": "note_99",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 33427,
+      "duration": 0
+    },
+    {
+      "id": "note_100",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 33759,
+      "duration": 0
+    },
+    {
+      "id": "note_101",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 33993,
+      "duration": 0
+    },
+    {
+      "id": "note_102",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 34360,
+      "duration": 0
+    },
+    {
+      "id": "note_103",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 34757,
+      "duration": 0
+    },
+    {
+      "id": "note_104",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 35089,
+      "duration": 0
+    },
+    {
+      "id": "note_105",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 35297,
+      "duration": 0
+    },
+    {
+      "id": "note_106",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 35624,
+      "duration": 0
+    },
+    {
+      "id": "note_107",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 35910,
+      "duration": 0
+    },
+    {
+      "id": "note_108",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 36312,
+      "duration": 0
+    },
+    {
+      "id": "note_109",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 36605,
+      "duration": 0
+    },
+    {
+      "id": "note_110",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 36877,
+      "duration": 0
+    },
+    {
+      "id": "note_111",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 37218,
+      "duration": 0
+    },
+    {
+      "id": "note_112",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 37648,
+      "duration": 0
+    },
+    {
+      "id": "note_113",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 37908,
+      "duration": 0
+    },
+    {
+      "id": "note_114",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 38125,
+      "duration": 0
+    },
+    {
+      "id": "note_115",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 38583,
+      "duration": 0
+    },
+    {
+      "id": "note_116",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 38831,
+      "duration": 0
+    },
+    {
+      "id": "note_117",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 39071,
+      "duration": 0
+    },
+    {
+      "id": "note_118",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 39408,
+      "duration": 0
+    },
+    {
+      "id": "note_119",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 39796,
+      "duration": 0
+    },
+    {
+      "id": "note_120",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 40034,
+      "duration": 0
+    },
+    {
+      "id": "note_121",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 40347,
+      "duration": 0
+    },
+    {
+      "id": "note_122",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 40762,
+      "duration": 0
+    },
+    {
+      "id": "note_123",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 41171,
+      "duration": 0
+    },
+    {
+      "id": "note_124",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 41346,
+      "duration": 0
+    },
+    {
+      "id": "note_125",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 41763,
+      "duration": 0
+    },
+    {
+      "id": "note_126",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 41920,
+      "duration": 0
+    },
+    {
+      "id": "note_127",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 42292,
+      "duration": 0
+    },
+    {
+      "id": "note_128",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 42728,
+      "duration": 0
+    },
+    {
+      "id": "note_129",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 42889,
+      "duration": 0
+    },
+    {
+      "id": "note_130",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 43284,
+      "duration": 0
+    },
+    {
+      "id": "note_131",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 43514,
+      "duration": 0
+    },
+    {
+      "id": "note_132",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 43886,
+      "duration": 0
+    },
+    {
+      "id": "note_133",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 44262,
+      "duration": 0
+    },
+    {
+      "id": "note_134",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 44517,
+      "duration": 0
+    },
+    {
+      "id": "note_135",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 44820,
+      "duration": 0
+    },
+    {
+      "id": "note_136",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 45233,
+      "duration": 0
+    },
+    {
+      "id": "note_137",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 45519,
+      "duration": 0
+    },
+    {
+      "id": "note_138",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 45831,
+      "duration": 0
+    },
+    {
+      "id": "note_139",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 46224,
+      "duration": 0
+    },
+    {
+      "id": "note_140",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 46523,
+      "duration": 0
+    },
+    {
+      "id": "note_141",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 46754,
+      "duration": 0
+    },
+    {
+      "id": "note_142",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 47138,
+      "duration": 0
+    },
+    {
+      "id": "note_143",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 47390,
+      "duration": 0
+    },
+    {
+      "id": "note_144",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 47669,
+      "duration": 0
+    },
+    {
+      "id": "note_145",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 48015,
+      "duration": 0
+    },
+    {
+      "id": "note_146",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 48293,
+      "duration": 0
+    },
+    {
+      "id": "note_147",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 48749,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_4",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 48749,
+      "duration": 0
+    },
+    {
+      "id": "note_148",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 49100,
+      "duration": 0
+    },
+    {
+      "id": "note_149",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 49258,
+      "duration": 0
+    },
+    {
+      "id": "note_150",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 49687,
+      "duration": 0
+    },
+    {
+      "id": "note_151",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 49874,
+      "duration": 0
+    },
+    {
+      "id": "note_152",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 50253,
+      "duration": 0
+    },
+    {
+      "id": "note_153",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 50554,
+      "duration": 0
+    },
+    {
+      "id": "note_154",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 50999,
+      "duration": 0
+    },
+    {
+      "id": "note_155",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 51242,
+      "duration": 0
+    },
+    {
+      "id": "note_156",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 51547,
+      "duration": 0
+    },
+    {
+      "id": "note_157",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 51784,
+      "duration": 0
+    },
+    {
+      "id": "note_158",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 52292,
+      "duration": 0
+    },
+    {
+      "id": "note_159",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 52546,
+      "duration": 0
+    },
+    {
+      "id": "note_160",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 52905,
+      "duration": 0
+    },
+    {
+      "id": "note_161",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 53107,
+      "duration": 0
+    },
+    {
+      "id": "note_162",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 53510,
+      "duration": 0
+    },
+    {
+      "id": "note_163",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 53847,
+      "duration": 0
+    },
+    {
+      "id": "note_164",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 54188,
+      "duration": 0
+    },
+    {
+      "id": "note_165",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 54450,
+      "duration": 0
+    },
+    {
+      "id": "note_166",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 54744,
+      "duration": 0
+    },
+    {
+      "id": "note_167",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 55155,
+      "duration": 0
+    },
+    {
+      "id": "note_168",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 55324,
+      "duration": 0
+    },
+    {
+      "id": "note_169",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 55705,
+      "duration": 0
+    },
+    {
+      "id": "note_170",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 55938,
+      "duration": 0
+    },
+    {
+      "id": "note_171",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 56289,
+      "duration": 0
+    },
+    {
+      "id": "note_172",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 56561,
+      "duration": 0
+    },
+    {
+      "id": "note_173",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 56933,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_27",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 56933,
+      "duration": 0
+    },
+    {
+      "id": "note_174",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 57306,
+      "duration": 0
+    },
+    {
+      "id": "note_175",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 57687,
+      "duration": 0
+    },
+    {
+      "id": "note_176",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 57881,
+      "duration": 0
+    },
+    {
+      "id": "note_177",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 58200,
+      "duration": 0
+    },
+    {
+      "id": "note_178",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 58438,
+      "duration": 0
+    },
+    {
+      "id": "note_179",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 58962,
+      "duration": 0
+    },
+    {
+      "id": "note_180",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 59227,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_8",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 59227,
+      "duration": 0
+    },
+    {
+      "id": "note_181",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 59461,
+      "duration": 0
+    },
+    {
+      "id": "note_182",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 59890,
+      "duration": 0
+    },
+    {
+      "id": "note_183",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 60237,
+      "duration": 0
+    },
+    {
+      "id": "note_184",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 60523,
+      "duration": 0
+    },
+    {
+      "id": "note_185",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 60735,
+      "duration": 0
+    },
+    {
+      "id": "note_186",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 61026,
+      "duration": 0
+    },
+    {
+      "id": "note_187",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 61471,
+      "duration": 0
+    },
+    {
+      "id": "note_188",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 61633,
+      "duration": 0
+    },
+    {
+      "id": "note_189",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 62015,
+      "duration": 0
+    },
+    {
+      "id": "note_190",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 62452,
+      "duration": 0
+    },
+    {
+      "id": "note_191",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 62570,
+      "duration": 0
+    },
+    {
+      "id": "note_192",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 63038,
+      "duration": 0
+    },
+    {
+      "id": "note_193",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 63333,
+      "duration": 0
+    },
+    {
+      "id": "note_194",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 63715,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_22",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 63715,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_36",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 63715,
+      "duration": 0
+    },
+    {
+      "id": "note_195",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 63839,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_33",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 63839,
+      "duration": 0
+    },
+    {
+      "id": "note_196",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 64281,
+      "duration": 0
+    },
+    {
+      "id": "note_197",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 64528,
+      "duration": 0
+    },
+    {
+      "id": "note_198",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 64822,
+      "duration": 0
+    },
+    {
+      "id": "note_199",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 65225,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_29",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 65225,
+      "duration": 0
+    },
+    {
+      "id": "note_200",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 65510,
+      "duration": 0
+    },
+    {
+      "id": "note_201",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 65832,
+      "duration": 0
+    },
+    {
+      "id": "note_202",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 66182,
+      "duration": 0
+    },
+    {
+      "id": "note_203",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 66454,
+      "duration": 0
+    },
+    {
+      "id": "note_204",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 66905,
+      "duration": 0
+    },
+    {
+      "id": "note_205",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 67204,
+      "duration": 0
+    },
+    {
+      "id": "note_206",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 67371,
+      "duration": 0
+    },
+    {
+      "id": "note_207",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 67784,
+      "duration": 0
+    },
+    {
+      "id": "note_208",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 68030,
+      "duration": 0
+    },
+    {
+      "id": "note_209",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 68282,
+      "duration": 0
+    },
+    {
+      "id": "note_210",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 68762,
+      "duration": 0
+    },
+    {
+      "id": "note_211",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 69050,
+      "duration": 0
+    },
+    {
+      "id": "note_212",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 69287,
+      "duration": 0
+    },
+    {
+      "id": "note_213",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 69623,
+      "duration": 0
+    },
+    {
+      "id": "note_214",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 70070,
+      "duration": 0
+    },
+    {
+      "id": "note_215",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 70320,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_34",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 70320,
+      "duration": 0
+    },
+    {
+      "id": "note_216",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 70688,
+      "duration": 0
+    },
+    {
+      "id": "note_217",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 70932,
+      "duration": 0
+    },
+    {
+      "id": "note_218",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 71184,
+      "duration": 0
+    },
+    {
+      "id": "note_219",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 71510,
+      "duration": 0
+    },
+    {
+      "id": "note_220",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 71902,
+      "duration": 0
+    },
+    {
+      "id": "note_221",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 72273,
+      "duration": 0
+    },
+    {
+      "id": "note_222",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 72528,
+      "duration": 0
+    },
+    {
+      "id": "note_223",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 72733,
+      "duration": 0
+    },
+    {
+      "id": "note_224",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 73217,
+      "duration": 0
+    },
+    {
+      "id": "note_225",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 73455,
+      "duration": 0
+    },
+    {
+      "id": "note_226",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 73857,
+      "duration": 0
+    },
+    {
+      "id": "note_227",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 73999,
+      "duration": 0
+    },
+    {
+      "id": "note_228",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 74351,
+      "duration": 0
+    },
+    {
+      "id": "note_229",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 74661,
+      "duration": 0
+    },
+    {
+      "id": "note_230",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 75062,
+      "duration": 0
+    },
+    {
+      "id": "note_231",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 75354,
+      "duration": 0
+    },
+    {
+      "id": "note_232",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 75592,
+      "duration": 0
+    },
+    {
+      "id": "note_233",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 76103,
+      "duration": 0
+    },
+    {
+      "id": "note_234",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 76346,
+      "duration": 0
+    },
+    {
+      "id": "note_235",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 76564,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_19",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 76564,
+      "duration": 0
+    },
+    {
+      "id": "note_236",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 77026,
+      "duration": 0
+    },
+    {
+      "id": "note_237",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 77188,
+      "duration": 0
+    },
+    {
+      "id": "note_238",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 77519,
+      "duration": 0
+    },
+    {
+      "id": "note_239",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 77988,
+      "duration": 0
+    },
+    {
+      "id": "note_240",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 78261,
+      "duration": 0
+    },
+    {
+      "id": "note_241",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 78445,
+      "duration": 0
+    },
+    {
+      "id": "note_242",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 78787,
+      "duration": 0
+    },
+    {
+      "id": "note_243",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 79081,
+      "duration": 0
+    },
+    {
+      "id": "note_244",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 79481,
+      "duration": 0
+    },
+    {
+      "id": "note_245",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 79764,
+      "duration": 0
+    },
+    {
+      "id": "note_246",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 80090,
+      "duration": 0
+    },
+    {
+      "id": "note_247",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 80390,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_6",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 80390,
+      "duration": 0
+    },
+    {
+      "id": "note_248",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 80779,
+      "duration": 0
+    },
+    {
+      "id": "note_249",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 81195,
+      "duration": 0
+    },
+    {
+      "id": "note_250",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 81325,
+      "duration": 0
+    },
+    {
+      "id": "note_251",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 81811,
+      "duration": 0
+    },
+    {
+      "id": "note_252",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 82087,
+      "duration": 0
+    },
+    {
+      "id": "note_253",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 82433,
+      "duration": 0
+    },
+    {
+      "id": "note_254",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 82719,
+      "duration": 0
+    },
+    {
+      "id": "note_255",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 83009,
+      "duration": 0
+    },
+    {
+      "id": "note_256",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 83362,
+      "duration": 0
+    },
+    {
+      "id": "note_257",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 83685,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_25",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 83685,
+      "duration": 0
+    },
+    {
+      "id": "note_258",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 84014,
+      "duration": 0
+    },
+    {
+      "id": "note_259",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 84303,
+      "duration": 0
+    },
+    {
+      "id": "note_260",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 84624,
+      "duration": 0
+    },
+    {
+      "id": "note_261",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 84923,
+      "duration": 0
+    },
+    {
+      "id": "note_262",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 85334,
+      "duration": 0
+    },
+    {
+      "id": "note_263",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 85466,
+      "duration": 0
+    },
+    {
+      "id": "note_264",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 85842,
+      "duration": 0
+    },
+    {
+      "id": "note_265",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 86180,
+      "duration": 0
+    },
+    {
+      "id": "note_266",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 86444,
+      "duration": 0
+    },
+    {
+      "id": "note_267",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 86865,
+      "duration": 0
+    },
+    {
+      "id": "note_268",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 87105,
+      "duration": 0
+    },
+    {
+      "id": "note_269",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 87501,
+      "duration": 0
+    },
+    {
+      "id": "note_270",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 87761,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_24",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 87761,
+      "duration": 0
+    },
+    {
+      "id": "note_271",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 88012,
+      "duration": 0
+    },
+    {
+      "id": "note_272",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 88425,
+      "duration": 0
+    },
+    {
+      "id": "note_273",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 88657,
+      "duration": 0
+    },
+    {
+      "id": "note_274",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 89044,
+      "duration": 0
+    },
+    {
+      "id": "note_275",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 89402,
+      "duration": 0
+    },
+    {
+      "id": "note_276",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 89689,
+      "duration": 0
+    },
+    {
+      "id": "note_277",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 90055,
+      "duration": 0
+    },
+    {
+      "id": "note_278",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 90253,
+      "duration": 0
+    },
+    {
+      "id": "note_279",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 90633,
+      "duration": 0
+    },
+    {
+      "id": "note_280",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 90934,
+      "duration": 0
+    },
+    {
+      "id": "note_281",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 91287,
+      "duration": 0
+    },
+    {
+      "id": "note_282",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 91521,
+      "duration": 0
+    },
+    {
+      "id": "note_283",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 91952,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_28",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 91952,
+      "duration": 0
+    },
+    {
+      "id": "note_284",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 92115,
+      "duration": 0
+    },
+    {
+      "id": "note_285",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 92453,
+      "duration": 0
+    },
+    {
+      "id": "note_286",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 92891,
+      "duration": 0
+    },
+    {
+      "id": "note_287",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 93231,
+      "duration": 0
+    },
+    {
+      "id": "note_288",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 93418,
+      "duration": 0
+    },
+    {
+      "id": "note_289",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 93781,
+      "duration": 0
+    },
+    {
+      "id": "note_290",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 94191,
+      "duration": 0
+    },
+    {
+      "id": "note_291",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 94485,
+      "duration": 0
+    },
+    {
+      "id": "note_292",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 94654,
+      "duration": 0
+    },
+    {
+      "id": "note_293",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 95011,
+      "duration": 0
+    },
+    {
+      "id": "note_294",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 95414,
+      "duration": 0
+    },
+    {
+      "id": "note_295",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 95708,
+      "duration": 0
+    },
+    {
+      "id": "note_296",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 96063,
+      "duration": 0
+    },
+    {
+      "id": "note_297",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 96376,
+      "duration": 0
+    },
+    {
+      "id": "note_298",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 96735,
+      "duration": 0
+    },
+    {
+      "id": "note_299",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 96933,
+      "duration": 0
+    },
+    {
+      "id": "note_300",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 97392,
+      "duration": 0
+    },
+    {
+      "id": "note_301",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 97615,
+      "duration": 0
+    },
+    {
+      "id": "note_302",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 97963,
+      "duration": 0
+    },
+    {
+      "id": "note_303",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 98315,
+      "duration": 0
+    },
+    {
+      "id": "note_304",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 98477,
+      "duration": 0
+    },
+    {
+      "id": "note_305",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 98987,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_15",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 98987,
+      "duration": 0
+    },
+    {
+      "id": "note_306",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 99139,
+      "duration": 0
+    },
+    {
+      "id": "note_307",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 99622,
+      "duration": 0
+    },
+    {
+      "id": "note_308",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 99878,
+      "duration": 0
+    },
+    {
+      "id": "note_309",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 100166,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_35",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 100166,
+      "duration": 0
+    },
+    {
+      "id": "note_310",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 100523,
+      "duration": 0
+    },
+    {
+      "id": "note_311",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 100701,
+      "duration": 0
+    },
+    {
+      "id": "note_312",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 101007,
+      "duration": 0
+    },
+    {
+      "id": "note_313",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 101520,
+      "duration": 0
+    },
+    {
+      "id": "note_314",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 101758,
+      "duration": 0
+    },
+    {
+      "id": "note_315",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 102030,
+      "duration": 0
+    },
+    {
+      "id": "note_316",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 102287,
+      "duration": 0
+    },
+    {
+      "id": "note_317",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 102769,
+      "duration": 0
+    },
+    {
+      "id": "note_318",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 102947,
+      "duration": 0
+    },
+    {
+      "id": "note_319",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 103263,
+      "duration": 0
+    },
+    {
+      "id": "note_320",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 103740,
+      "duration": 0
+    },
+    {
+      "id": "note_321",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 104038,
+      "duration": 0
+    },
+    {
+      "id": "note_322",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 104341,
+      "duration": 0
+    },
+    {
+      "id": "note_323",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 104535,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_5",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 104535,
+      "duration": 0
+    },
+    {
+      "id": "note_324",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 104829,
+      "duration": 0
+    },
+    {
+      "id": "note_325",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 105233,
+      "duration": 0
+    },
+    {
+      "id": "note_326",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 105491,
+      "duration": 0
+    },
+    {
+      "id": "note_327",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 105840,
+      "duration": 0
+    },
+    {
+      "id": "note_328",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 106264,
+      "duration": 0
+    },
+    {
+      "id": "note_329",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 106431,
+      "duration": 0
+    },
+    {
+      "id": "note_330",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 106858,
+      "duration": 0
+    },
+    {
+      "id": "note_331",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 107239,
+      "duration": 0
+    },
+    {
+      "id": "note_332",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 107546,
+      "duration": 0
+    },
+    {
+      "id": "note_333",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 107822,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_9",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 107822,
+      "duration": 0
+    },
+    {
+      "id": "note_334",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 108052,
+      "duration": 0
+    },
+    {
+      "id": "note_335",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 108385,
+      "duration": 0
+    },
+    {
+      "id": "note_336",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 108708,
+      "duration": 0
+    },
+    {
+      "id": "note_337",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 109127,
+      "duration": 0
+    },
+    {
+      "id": "note_338",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 109439,
+      "duration": 0
+    },
+    {
+      "id": "note_339",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 109708,
+      "duration": 0
+    },
+    {
+      "id": "note_340",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 109952,
+      "duration": 0
+    },
+    {
+      "id": "note_341",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 110277,
+      "duration": 0
+    },
+    {
+      "id": "note_342",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 110581,
+      "duration": 0
+    },
+    {
+      "id": "note_343",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 111037,
+      "duration": 0
+    },
+    {
+      "id": "note_344",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 111264,
+      "duration": 0
+    },
+    {
+      "id": "note_345",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 111489,
+      "duration": 0
+    },
+    {
+      "id": "note_346",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 111964,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_13",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 111964,
+      "duration": 0
+    },
+    {
+      "id": "note_347",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 112334,
+      "duration": 0
+    },
+    {
+      "id": "note_348",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 112647,
+      "duration": 0
+    },
+    {
+      "id": "note_349",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 112751,
+      "duration": 0
+    },
+    {
+      "id": "note_350",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 113157,
+      "duration": 0
+    },
+    {
+      "id": "note_351",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 113522,
+      "duration": 0
+    },
+    {
+      "id": "note_352",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 113898,
+      "duration": 0
+    },
+    {
+      "id": "note_353",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 114093,
+      "duration": 0
+    },
+    {
+      "id": "note_354",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 114541,
+      "duration": 0
+    },
+    {
+      "id": "note_355",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 114691,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_18",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 114691,
+      "duration": 0
+    },
+    {
+      "id": "note_356",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 115141,
+      "duration": 0
+    },
+    {
+      "id": "note_357",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 115492,
+      "duration": 0
+    },
+    {
+      "id": "note_358",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 115680,
+      "duration": 0
+    },
+    {
+      "id": "note_359",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 115931,
+      "duration": 0
+    },
+    {
+      "id": "note_360",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 116373,
+      "duration": 0
+    },
+    {
+      "id": "note_361",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 116592,
+      "duration": 0
+    },
+    {
+      "id": "note_362",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 116895,
+      "duration": 0
+    },
+    {
+      "id": "note_363",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 117306,
+      "duration": 0
+    },
+    {
+      "id": "note_364",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 117608,
+      "duration": 0
+    },
+    {
+      "id": "note_365",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 117847,
+      "duration": 0
+    },
+    {
+      "id": "note_366",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 118274,
+      "duration": 0
+    },
+    {
+      "id": "note_367",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 118627,
+      "duration": 0
+    },
+    {
+      "id": "note_368",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 118862,
+      "duration": 0
+    },
+    {
+      "id": "note_369",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 119208,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_30",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 119208,
+      "duration": 0
+    },
+    {
+      "id": "note_370",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 119582,
+      "duration": 0
+    },
+    {
+      "id": "note_371",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 119740,
+      "duration": 0
+    },
+    {
+      "id": "note_372",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 120234,
+      "duration": 0
+    },
+    {
+      "id": "note_373",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 120385,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_23",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 120385,
+      "duration": 0
+    },
+    {
+      "id": "note_374",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 120869,
+      "duration": 0
+    },
+    {
+      "id": "note_375",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 121044,
+      "duration": 0
+    },
+    {
+      "id": "note_376",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 121386,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_7",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 121386,
+      "duration": 0
+    },
+    {
+      "id": "note_377",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 121748,
+      "duration": 0
+    },
+    {
+      "id": "note_378",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 122102,
+      "duration": 0
+    },
+    {
+      "id": "note_379",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 122497,
+      "duration": 0
+    },
+    {
+      "id": "note_380",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 122810,
+      "duration": 0
+    },
+    {
+      "id": "note_381",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 122933,
+      "duration": 0
+    },
+    {
+      "id": "note_382",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 123375,
+      "duration": 0
+    },
+    {
+      "id": "note_383",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 123690,
+      "duration": 0
+    },
+    {
+      "id": "note_384",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 123971,
+      "duration": 0
+    },
+    {
+      "id": "note_385",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 124386,
+      "duration": 0
+    },
+    {
+      "id": "note_386",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 124545,
+      "duration": 0
+    },
+    {
+      "id": "note_387",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 124870,
+      "duration": 0
+    },
+    {
+      "id": "note_388",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 125339,
+      "duration": 0
+    },
+    {
+      "id": "note_389",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 125493,
+      "duration": 0
+    },
+    {
+      "id": "note_390",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 125913,
+      "duration": 0
+    },
+    {
+      "id": "note_391",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 126134,
+      "duration": 0
+    },
+    {
+      "id": "note_392",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 126624,
+      "duration": 0
+    },
+    {
+      "id": "note_393",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 126764,
+      "duration": 0
+    },
+    {
+      "id": "note_394",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 127092,
+      "duration": 0
+    },
+    {
+      "id": "note_395",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 127417,
+      "duration": 0
+    },
+    {
+      "id": "note_396",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 127757,
+      "duration": 0
+    },
+    {
+      "id": "note_397",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 128088,
+      "duration": 0
+    },
+    {
+      "id": "note_398",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 128327,
+      "duration": 0
+    },
+    {
+      "id": "note_399",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 128811,
+      "duration": 0
+    },
+    {
+      "id": "note_400",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 129094,
+      "duration": 0
+    },
+    {
+      "id": "note_401",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 129344,
+      "duration": 0
+    },
+    {
+      "id": "note_402",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 129716,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_1",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 129716,
+      "duration": 0
+    },
+    {
+      "id": "note_403",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 130032,
+      "duration": 0
+    },
+    {
+      "id": "note_404",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 130428,
+      "duration": 0
+    },
+    {
+      "id": "note_405",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 130548,
+      "duration": 0
+    },
+    {
+      "id": "note_406",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 130981,
+      "duration": 0
+    },
+    {
+      "id": "note_407",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 131332,
+      "duration": 0
+    },
+    {
+      "id": "note_408",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 131538,
+      "duration": 0
+    },
+    {
+      "id": "note_409",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 131912,
+      "duration": 0
+    },
+    {
+      "id": "note_410",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 132273,
+      "duration": 0
+    },
+    {
+      "id": "note_411",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 132613,
+      "duration": 0
+    },
+    {
+      "id": "note_412",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 132915,
+      "duration": 0
+    },
+    {
+      "id": "note_413",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 133269,
+      "duration": 0
+    },
+    {
+      "id": "note_414",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 133501,
+      "duration": 0
+    },
+    {
+      "id": "note_415",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 133717,
+      "duration": 0
+    },
+    {
+      "id": "note_416",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 134150,
+      "duration": 0
+    },
+    {
+      "id": "note_417",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 134447,
+      "duration": 0
+    },
+    {
+      "id": "note_418",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 134792,
+      "duration": 0
+    },
+    {
+      "id": "note_419",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 135112,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_12",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 135112,
+      "duration": 0
+    },
+    {
+      "id": "note_420",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 135467,
+      "duration": 0
+    },
+    {
+      "id": "note_421",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 135619,
+      "duration": 0
+    },
+    {
+      "id": "note_422",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 135951,
+      "duration": 0
+    },
+    {
+      "id": "note_423",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 136367,
+      "duration": 0
+    },
+    {
+      "id": "note_424",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 136683,
+      "duration": 0
+    },
+    {
+      "id": "note_425",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 136909,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_17",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 136909,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_37",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 136909,
+      "duration": 0
+    },
+    {
+      "id": "note_426",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 137252,
+      "duration": 0
+    },
+    {
+      "id": "note_427",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 137581,
+      "duration": 0
+    },
+    {
+      "id": "note_428",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 137955,
+      "duration": 0
+    },
+    {
+      "id": "note_429",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 138243,
+      "duration": 0
+    },
+    {
+      "id": "note_430",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 138583,
+      "duration": 0
+    },
+    {
+      "id": "note_431",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 138820,
+      "duration": 0
+    },
+    {
+      "id": "note_432",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 139331,
+      "duration": 0
+    },
+    {
+      "id": "note_433",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 139608,
+      "duration": 0
+    },
+    {
+      "id": "note_434",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 139853,
+      "duration": 0
+    },
+    {
+      "id": "note_435",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 140181,
+      "duration": 0
+    },
+    {
+      "id": "note_436",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 140406,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_2",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 140406,
+      "duration": 0
+    },
+    {
+      "id": "note_437",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 140764,
+      "duration": 0
+    },
+    {
+      "id": "note_438",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 141227,
+      "duration": 0
+    },
+    {
+      "id": "note_439",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 141412,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_31",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 141412,
+      "duration": 0
+    },
+    {
+      "id": "note_440",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 141680,
+      "duration": 0
+    },
+    {
+      "id": "note_441",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 141977,
+      "duration": 0
+    },
+    {
+      "id": "note_442",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 142365,
+      "duration": 0
+    },
+    {
+      "id": "note_443",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 142619,
+      "duration": 0
+    },
+    {
+      "id": "note_444",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 143075,
+      "duration": 0
+    },
+    {
+      "id": "note_445",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 143378,
+      "duration": 0
+    },
+    {
+      "id": "note_446",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 143675,
+      "duration": 0
+    },
+    {
+      "id": "note_447",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 144095,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_21",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 144095,
+      "duration": 0
+    },
+    {
+      "id": "note_448",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 144306,
+      "duration": 0
+    },
+    {
+      "id": "note_449",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 144640,
+      "duration": 0
+    },
+    {
+      "id": "note_450",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 144932,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_10",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 144932,
+      "duration": 0
+    },
+    {
+      "id": "note_451",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 145159,
+      "duration": 0
+    },
+    {
+      "id": "note_452",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 145643,
+      "duration": 0
+    },
+    {
+      "id": "note_453",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 145859,
+      "duration": 0
+    },
+    {
+      "id": "note_454",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 146271,
+      "duration": 0
+    },
+    {
+      "id": "note_455",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 146556,
+      "duration": 0
+    },
+    {
+      "id": "note_456",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 146847,
+      "duration": 0
+    },
+    {
+      "id": "note_457",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 147091,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_0",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 147091,
+      "duration": 0
+    },
+    {
+      "id": "note_458",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 147541,
+      "duration": 0
+    },
+    {
+      "id": "note_459",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 147812,
+      "duration": 0
+    },
+    {
+      "id": "note_460",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 148036,
+      "duration": 0
+    },
+    {
+      "id": "note_461",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 148430,
+      "duration": 0
+    },
+    {
+      "id": "note_462",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 148821,
+      "duration": 0
+    },
+    {
+      "id": "note_463",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 149160,
+      "duration": 0
+    },
+    {
+      "id": "note_464",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 149311,
+      "duration": 0
+    },
+    {
+      "id": "note_465",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 149702,
+      "duration": 0
+    },
+    {
+      "id": "note_466",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 150088,
+      "duration": 0
+    },
+    {
+      "id": "note_467",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 150287,
+      "duration": 0
+    },
+    {
+      "id": "note_468",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 150650,
+      "duration": 0
+    },
+    {
+      "id": "note_469",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 151078,
+      "duration": 0
+    },
+    {
+      "id": "note_470",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 151301,
+      "duration": 0
+    },
+    {
+      "id": "note_471",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 151649,
+      "duration": 0
+    },
+    {
+      "id": "note_472",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 151963,
+      "duration": 0
+    },
+    {
+      "id": "note_473",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 152155,
+      "duration": 0
+    },
+    {
+      "id": "note_474",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 152541,
+      "duration": 0
+    },
+    {
+      "id": "note_475",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 152810,
+      "duration": 0
+    },
+    {
+      "id": "note_476",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 153193,
+      "duration": 0
+    },
+    {
+      "id": "note_477",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 153611,
+      "duration": 0
+    },
+    {
+      "id": "note_478",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 153864,
+      "duration": 0
+    },
+    {
+      "id": "note_479",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 154215,
+      "duration": 0
+    },
+    {
+      "id": "note_480",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 154390,
+      "duration": 0
+    },
+    {
+      "id": "note_481",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 154895,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_38",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 154895,
+      "duration": 0
+    },
+    {
+      "id": "note_482",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 155053,
+      "duration": 0
+    },
+    {
+      "id": "note_483",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 155377,
+      "duration": 0
+    },
+    {
+      "id": "note_484",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 155844,
+      "duration": 0
+    },
+    {
+      "id": "note_485",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 155973,
+      "duration": 0
+    },
+    {
+      "id": "note_486",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 156417,
+      "duration": 0
+    },
+    {
+      "id": "note_487",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 156643,
+      "duration": 0
+    },
+    {
+      "id": "note_488",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 157017,
+      "duration": 0
+    },
+    {
+      "id": "note_489",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 157323,
+      "duration": 0
+    },
+    {
+      "id": "note_490",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 157538,
+      "duration": 0
+    },
+    {
+      "id": "note_491",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 157960,
+      "duration": 0
+    },
+    {
+      "id": "note_492",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 158297,
+      "duration": 0
+    },
+    {
+      "id": "note_493",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 158572,
+      "duration": 0
+    },
+    {
+      "id": "note_494",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 159023,
+      "duration": 0
+    },
+    {
+      "id": "note_495",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 159210,
+      "duration": 0
+    },
+    {
+      "id": "note_496",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 159645,
+      "duration": 0
+    },
+    {
+      "id": "note_497",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 159774,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_39",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 159774,
+      "duration": 0
+    },
+    {
+      "id": "note_498",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 160127,
+      "duration": 0
+    },
+    {
+      "id": "note_499",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 160525,
+      "duration": 0
+    },
+    {
+      "id": "note_500",
+      "type": "TAP",
+      "lane": 1,
+      "timing": 160777,
+      "duration": 0
+    },
+    {
+      "id": "note_501",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 161178,
+      "duration": 0
+    },
+    {
+      "id": "note_502",
+      "type": "TAP",
+      "lane": 3,
+      "timing": 161367,
+      "duration": 0
+    },
+    {
+      "id": "note_503",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 161876,
+      "duration": 0
+    },
+    {
+      "id": "note_multi_11",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 161876,
+      "duration": 0
+    },
+    {
+      "id": "note_504",
+      "type": "TAP",
+      "lane": 2,
+      "timing": 162123,
+      "duration": 0
+    },
+    {
+      "id": "note_505",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 162369,
+      "duration": 0
+    },
+    {
+      "id": "note_506",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 162826,
+      "duration": 0
+    },
+    {
+      "id": "note_507",
+      "type": "TAP",
+      "lane": 0,
+      "timing": 163095,
+      "duration": 0
+    },
+    {
+      "id": "note_508",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 163464,
+      "duration": 0
+    },
+    {
+      "id": "note_509",
+      "type": "TAP",
+      "lane": 4,
+      "timing": 163583,
+      "duration": 0
+    }
+  ]
+}
