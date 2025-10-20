@@ -47,7 +47,7 @@ body:has(.rhythm-gameplay.screen--visible) .bottom-navigation {
   left: 0;
   right: 0;
   height: 60%;
-  background-image: url('/assets/mockups/rhythm/stage.png');
+  background-image: url('./mockups/rhythm/stage.png');
   background-size: cover;
   background-position: center;
   z-index: 0;

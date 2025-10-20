@@ -67,6 +67,22 @@ class KpopDanceBattleGame {
       
       console.log('[KpopDanceBattle] Loading game data...');
       
+      // Check for reset parameter (useful for testing on Vibeforge)
+      const urlParams = new URLSearchParams(window.location.search);
+      const shouldReset = urlParams.has('reset') || urlParams.has('cleardata');
+      
+      if (shouldReset) {
+        console.log('[KpopDanceBattle] Reset parameter detected - clearing save data');
+        localStorage.clear();
+        sessionStorage.clear();
+        // Reload without the parameter
+        const url = new URL(window.location.href);
+        url.searchParams.delete('reset');
+        url.searchParams.delete('cleardata');
+        window.location.href = url.toString();
+        return;
+      }
+      
       // Try to load existing save data
       const savedState = await this.saveSystem.load();
       if (savedState) {

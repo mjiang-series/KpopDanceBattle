@@ -115,10 +115,10 @@ export class RhythmGameplayScreen extends UnifiedBaseScreen {
       <!-- Characters Stage -->
       <div class="characters-stage">
         <div class="character character-zephyr">
-          <img src="assets/mockups/rhythm/zephyr_chibi.png" alt="Zephyr" />
+          <img src="./assets/mockups/rhythm/zephyr_chibi.png" alt="Zephyr" />
         </div>
         <div class="character character-player">
-          <img src="assets/mockups/rhythm/player_chibi.png" alt="Player" />
+          <img src="./assets/mockups/rhythm/player_chibi.png" alt="Player" />
         </div>
       </div>
       
